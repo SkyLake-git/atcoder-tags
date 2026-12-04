@@ -19315,5 +19315,3292 @@
       "query",
       "query:static"
     ]
+  },
+  "abc441_a": {
+    "problem-name": "A - Black Square",
+    "tags": [
+      "math",
+      "grid"
+    ]
+  },
+  "abc441_b": {
+    "problem-name": "B - Two Languages",
+    "tags": [
+      "casework",
+      "implementation",
+      "string"
+    ]
+  },
+  "abc441_c": {
+    "problem-name": "C - Sake or Water",
+    "tags": [
+      "greedy",
+      "sorting",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc441_d": {
+    "problem-name": "D - Paid Walk",
+    "tags": [
+      "brute-force",
+      "depth-first-search",
+      "adjacency-list",
+      "directed-graph",
+      "graph",
+      "weighted-graph"
+    ]
+  },
+  "abc441_e": {
+    "problem-name": "E - A > B substring",
+    "tags": [
+      "inversion-count",
+      "prefix-sum",
+      "counting",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc441_f": {
+    "problem-name": "F - Must Buy",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:knapsack-dp",
+      "maximization"
+    ]
+  },
+  "abc441_g": {
+    "problem-name": "G - Takoyaki and Flip",
+    "tags": [
+      "segment-tree",
+      "segment-tree:lazy",
+      "query",
+      "query:dynamic",
+      "query:range",
+      "query:range-minimum"
+    ]
+  },
+  "abc442_a": {
+    "problem-name": "A - Count .",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc442_b": {
+    "problem-name": "B - Music Player",
+    "tags": [
+      "implementation",
+      "simulation"
+    ]
+  },
+  "abc442_c": {
+    "problem-name": "C - Peer Review",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "counting"
+    ]
+  },
+  "abc442_d": {
+    "problem-name": "D - Swap and Range Sum",
+    "tags": [
+      "prefix-sum",
+      "query",
+      "query:dynamic",
+      "query:range",
+      "sequence"
+    ]
+  },
+  "abc442_e": {
+    "problem-name": "E - Laser Takahashi",
+    "tags": [
+      "geometry",
+      "geometry:arg-sort",
+      "sorting",
+      "floating-point",
+      "query",
+      "query:static"
+    ]
+  },
+  "abc442_f": {
+    "problem-name": "F - Diagonal Separation 2",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:dp-optimization",
+      "prefix-sum",
+      "grid",
+      "minimization"
+    ]
+  },
+  "abc442_g": {
+    "problem-name": "G - Lightweight Knapsack",
+    "tags": [
+      "brute-force",
+      "greedy",
+      "modular-arithmetic",
+      "sorting",
+      "maximization"
+    ]
+  },
+  "abc443_a": {
+    "problem-name": "A - Append s",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc443_b": {
+    "problem-name": "B - Setsubun",
+    "tags": [
+      "binary-search",
+      "brute-force",
+      "math",
+      "parametric-search",
+      "minimization",
+      "simulation"
+    ]
+  },
+  "abc443_c": {
+    "problem-name": "C - Chokutter Addiction",
+    "tags": [
+      "implementation",
+      "simulation"
+    ]
+  },
+  "abc443_d": {
+    "problem-name": "D - Pawn Line",
+    "tags": [
+      "greedy",
+      "minimization",
+      "multiple-test-cases",
+      "sequence"
+    ]
+  },
+  "abc443_e": {
+    "problem-name": "E - Climbing Silver",
+    "tags": [
+      "dynamic-programming",
+      "grid",
+      "multiple-test-cases"
+    ]
+  },
+  "abc443_f": {
+    "problem-name": "F - Non-Increasing Number",
+    "tags": [
+      "breadth-first-search",
+      "dynamic-programming",
+      "modular-arithmetic",
+      "queue",
+      "minimization"
+    ]
+  },
+  "abc443_g": {
+    "problem-name": "G - Another Mod of Linear Problem",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:floor-sum",
+      "counting",
+      "multiple-test-cases"
+    ]
+  },
+  "abc444_a": {
+    "problem-name": "A - Repdigit",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc444_b": {
+    "problem-name": "B - Digit Sum",
+    "tags": [
+      "brute-force",
+      "counting"
+    ]
+  },
+  "abc444_c": {
+    "problem-name": "C - AtCoder Riko",
+    "tags": [
+      "casework",
+      "sorting",
+      "sequence"
+    ]
+  },
+  "abc444_d": {
+    "problem-name": "D - Many Repunit Sum",
+    "tags": [
+      "contribution-technique",
+      "math",
+      "prefix-sum",
+      "arbitrary-precision"
+    ]
+  },
+  "abc444_e": {
+    "problem-name": "E - Sparse Range",
+    "tags": [
+      "two-pointers",
+      "set",
+      "counting",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc444_f": {
+    "problem-name": "F - Half and Median",
+    "tags": [
+      "binary-search",
+      "greedy",
+      "parametric-search",
+      "sorting",
+      "maximization",
+      "median",
+      "multiple-test-cases"
+    ]
+  },
+  "abc444_g": {
+    "problem-name": "G - Kyoen",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "math",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:prime",
+      "counting",
+      "periodicity"
+    ]
+  },
+  "abc445_a": {
+    "problem-name": "A - Strong Word",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc445_b": {
+    "problem-name": "B - Center Alignment",
+    "tags": [
+      "implementation",
+      "string"
+    ]
+  },
+  "abc445_c": {
+    "problem-name": "C - Sugoroku Destination",
+    "tags": [
+      "dynamic-programming",
+      "sequence"
+    ]
+  },
+  "abc445_d": {
+    "problem-name": "D - Reconstruct Chocolate",
+    "tags": [
+      "greedy",
+      "sorting",
+      "construction",
+      "grid"
+    ]
+  },
+  "abc445_e": {
+    "problem-name": "E - Many LCMs",
+    "tags": [
+      "fast-exponentiation",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:lcm",
+      "number-theory:modular-inverse",
+      "number-theory:prime",
+      "number-theory:sieve",
+      "map",
+      "multiple-test-cases",
+      "sequence"
+    ]
+  },
+  "abc445_f": {
+    "problem-name": "F - Exactly K Steps 2",
+    "tags": [
+      "fast-exponentiation",
+      "graph-algorithm",
+      "graph-algorithm:shortest-path",
+      "matrix-exponentiation",
+      "adjacency-matrix",
+      "matrix",
+      "complete-graph",
+      "directed-graph",
+      "graph",
+      "minimization",
+      "weighted-graph"
+    ]
+  },
+  "abc445_g": {
+    "problem-name": "G - Knight Placement",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:maximum-flow",
+      "graph-algorithm:min-cut",
+      "number-theory",
+      "number-theory:gcd",
+      "parity",
+      "bipartite-graph",
+      "construction",
+      "graph",
+      "grid",
+      "maximization",
+      "undirected-graph"
+    ]
+  },
+  "abc446_a": {
+    "problem-name": "A - Handmaid",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc446_b": {
+    "problem-name": "B - Greedy Draft",
+    "tags": [
+      "implementation",
+      "simulation"
+    ]
+  },
+  "abc446_c": {
+    "problem-name": "C - Omelette Restaurant",
+    "tags": [
+      "implementation",
+      "queue",
+      "multiple-test-cases",
+      "simulation"
+    ]
+  },
+  "abc446_d": {
+    "problem-name": "D - Max Straight",
+    "tags": [
+      "dynamic-programming",
+      "map",
+      "maximization",
+      "sequence",
+      "subsequence"
+    ]
+  },
+  "abc446_e": {
+    "problem-name": "E - Multiple-Free Sequences",
+    "tags": [
+      "breadth-first-search",
+      "depth-first-search",
+      "modular-arithmetic",
+      "adjacency-list",
+      "queue",
+      "counting",
+      "directed-graph",
+      "graph",
+      "sequence"
+    ]
+  },
+  "abc446_f": {
+    "problem-name": "F - Reachable Set 2",
+    "tags": [
+      "depth-first-search",
+      "prefix-sum",
+      "adjacency-list",
+      "directed-graph",
+      "graph",
+      "minimization"
+    ]
+  },
+  "abc446_g": {
+    "problem-name": "G - 221 Subsequence",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "dynamic-programming:dp-optimization",
+      "modular-arithmetic",
+      "prefix-sum",
+      "segment-tree",
+      "counting",
+      "sequence",
+      "subsequence"
+    ]
+  },
+  "abc447_a": {
+    "problem-name": "A - Seats 2",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc447_b": {
+    "problem-name": "B - mpp",
+    "tags": [
+      "implementation",
+      "string"
+    ]
+  },
+  "abc447_c": {
+    "problem-name": "C - Insert and Erase A",
+    "tags": [
+      "invariant",
+      "minimization",
+      "string"
+    ]
+  },
+  "abc447_d": {
+    "problem-name": "D - Take ABC 2",
+    "tags": [
+      "greedy",
+      "maximization",
+      "string",
+      "subsequence"
+    ]
+  },
+  "abc447_e": {
+    "problem-name": "E - Divide Graph",
+    "tags": [
+      "greedy",
+      "modular-arithmetic",
+      "union-find",
+      "connected-components",
+      "graph",
+      "minimization",
+      "undirected-graph",
+      "weighted-graph"
+    ]
+  },
+  "abc447_f": {
+    "problem-name": "F - Centipede Graph",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:tree-dp",
+      "graph-algorithm",
+      "graph-algorithm:tree-diameter",
+      "adjacency-list",
+      "maximization",
+      "multiple-test-cases",
+      "tree"
+    ]
+  },
+  "abc447_g": {
+    "problem-name": "G - Div. 1 & Div. 2",
+    "tags": [
+      "ad-hoc",
+      "segment-tree",
+      "maximization",
+      "sequence"
+    ]
+  },
+  "abc448_a": {
+    "problem-name": "A - chmin",
+    "tags": [
+      "sequence",
+      "simulation"
+    ]
+  },
+  "abc448_b": {
+    "problem-name": "B - Pepper Addiction",
+    "tags": [
+      "greedy",
+      "maximization"
+    ]
+  },
+  "abc448_c": {
+    "problem-name": "C - Except and Min",
+    "tags": [
+      "pigeonhole-principle",
+      "sorting",
+      "query",
+      "query:static"
+    ]
+  },
+  "abc448_d": {
+    "problem-name": "D - Integer-duplicated Path",
+    "tags": [
+      "depth-first-search",
+      "adjacency-list",
+      "set",
+      "tree"
+    ]
+  },
+  "abc448_e": {
+    "problem-name": "E - Simple Division",
+    "tags": [
+      "doubling",
+      "fast-exponentiation",
+      "math",
+      "modular-arithmetic",
+      "overflow"
+    ]
+  },
+  "abc448_f": {
+    "problem-name": "F - Authentic Traveling Salesman Problem",
+    "tags": [
+      "geometry",
+      "geometry:manhattan-distance",
+      "graph-algorithm",
+      "graph-algorithm:hamiltonian-path",
+      "math",
+      "sorting",
+      "sqrt-decomposition",
+      "construction"
+    ]
+  },
+  "abc448_g": {
+    "problem-name": "G - Conquest",
+    "tags": [
+      "convex-hull-trick",
+      "game-theory",
+      "game-theory:minimax",
+      "geometry",
+      "geometry:convexity",
+      "linear-programming",
+      "ternary-search",
+      "li-chao-tree",
+      "persistent-data-structure",
+      "floating-point",
+      "game",
+      "multiple-test-cases",
+      "probability"
+    ]
+  },
+  "abc449_a": {
+    "problem-name": "A - π",
+    "tags": [
+      "math",
+      "floating-point"
+    ]
+  },
+  "abc449_b": {
+    "problem-name": "B - Deconstruct Chocolate",
+    "tags": [
+      "implementation",
+      "query",
+      "query:dynamic",
+      "simulation"
+    ]
+  },
+  "abc449_c": {
+    "problem-name": "C - Comfortable Distance",
+    "tags": [
+      "prefix-sum",
+      "sliding-window",
+      "counting",
+      "string"
+    ]
+  },
+  "abc449_d": {
+    "problem-name": "D - Make Target 2",
+    "tags": [
+      "brute-force",
+      "casework",
+      "math",
+      "counting"
+    ]
+  },
+  "abc449_e": {
+    "problem-name": "E - A += v",
+    "tags": [
+      "binary-search",
+      "sorting",
+      "fenwick-tree",
+      "kth-element",
+      "offline-processing",
+      "periodicity",
+      "query",
+      "query:static",
+      "sequence"
+    ]
+  },
+  "abc449_f": {
+    "problem-name": "F - Grid Clipping",
+    "tags": [
+      "geometry",
+      "geometry:sweep-line",
+      "multiset",
+      "counting",
+      "grid"
+    ]
+  },
+  "abc449_g": {
+    "problem-name": "G - Many Repunit Sum 2",
+    "tags": [
+      "fast-exponentiation",
+      "greedy",
+      "math",
+      "modular-arithmetic",
+      "polynomial-algorithm",
+      "polynomial-algorithm:convolution",
+      "polynomial-algorithm:formal-power-series",
+      "polynomial-algorithm:number-theoretic-transform",
+      "prefix-sum",
+      "counting",
+      "polynomial"
+    ]
+  },
+  "abc450_a": {
+    "problem-name": "A - 3,2,1,GO",
+    "tags": [
+      "implementation"
+    ]
+  },
+  "abc450_b": {
+    "problem-name": "B - Split Ticketing",
+    "tags": [
+      "brute-force"
+    ]
+  },
+  "abc450_c": {
+    "problem-name": "C - Puddles",
+    "tags": [
+      "breadth-first-search",
+      "queue",
+      "union-find",
+      "connected-components",
+      "grid"
+    ]
+  },
+  "abc450_d": {
+    "problem-name": "D - Minimize Range",
+    "tags": [
+      "invariant",
+      "modular-arithmetic",
+      "sorting",
+      "deque",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc450_e": {
+    "problem-name": "E - Fibonacci String",
+    "tags": [
+      "prefix-sum",
+      "recursion",
+      "query",
+      "query:range",
+      "query:static",
+      "string"
+    ]
+  },
+  "abc450_f": {
+    "problem-name": "F - Strongly Connected 2",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "dynamic-programming:dp-optimization",
+      "modular-arithmetic",
+      "sorting",
+      "segment-tree",
+      "segment-tree:lazy",
+      "counting",
+      "directed-graph",
+      "graph"
+    ]
+  },
+  "abc450_g": {
+    "problem-name": "G - Random Subtraction",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "expected-value",
+      "sequence",
+      "symmetry"
+    ]
+  },
+  "abc451_a": {
+    "problem-name": "A - illegal",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc451_b": {
+    "problem-name": "B - Personnel Change",
+    "tags": [
+      "implementation"
+    ]
+  },
+  "abc451_c": {
+    "problem-name": "C - Understory",
+    "tags": [
+      "heap",
+      "heap:priority-queue",
+      "query",
+      "query:dynamic",
+      "simulation"
+    ]
+  },
+  "abc451_d": {
+    "problem-name": "D - Concat Power of 2",
+    "tags": [
+      "brute-force",
+      "sorting",
+      "set",
+      "kth-element"
+    ]
+  },
+  "abc451_e": {
+    "problem-name": "E - Tree Distance",
+    "tags": [
+      "depth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:minimum-spanning-tree",
+      "sorting",
+      "adjacency-list",
+      "adjacency-matrix",
+      "complete-graph",
+      "dense-graph",
+      "graph",
+      "tree",
+      "undirected-graph",
+      "weighted-graph"
+    ]
+  },
+  "abc451_f": {
+    "problem-name": "F - Make Bipartite 3",
+    "tags": [
+      "small-to-large",
+      "set",
+      "union-find",
+      "bipartite-graph",
+      "connected-components",
+      "graph",
+      "minimization",
+      "query",
+      "query:dynamic",
+      "undirected-graph"
+    ]
+  },
+  "abc451_g": {
+    "problem-name": "G - Minimum XOR Walk",
+    "tags": [
+      "bitwise",
+      "bitwise:xor-basis",
+      "adjacency-list",
+      "trie",
+      "trie:binary",
+      "counting",
+      "graph",
+      "multiple-test-cases",
+      "undirected-graph",
+      "weighted-graph"
+    ]
+  },
+  "abc452_a": {
+    "problem-name": "A - Gothec",
+    "tags": [
+      "brute-force"
+    ]
+  },
+  "abc452_b": {
+    "problem-name": "B - Draw Frame",
+    "tags": [
+      "implementation",
+      "grid"
+    ]
+  },
+  "abc452_c": {
+    "problem-name": "C - Fishbones",
+    "tags": [
+      "implementation",
+      "string"
+    ]
+  },
+  "abc452_d": {
+    "problem-name": "D - No-Subsequence Substring",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "counting",
+      "string",
+      "subarray",
+      "subsequence"
+    ]
+  },
+  "abc452_e": {
+    "problem-name": "E - You WILL Like Sigma Problem",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "prefix-sum",
+      "sequence"
+    ]
+  },
+  "abc452_f": {
+    "problem-name": "F - Interval Inversion Count",
+    "tags": [
+      "inversion-count",
+      "two-pointers",
+      "fenwick-tree",
+      "counting",
+      "interval",
+      "permutation",
+      "subarray"
+    ]
+  },
+  "abc452_g": {
+    "problem-name": "G - 221 Substring",
+    "tags": [
+      "run-length-encoding",
+      "string-algorithm",
+      "lcp-array",
+      "suffix-array",
+      "counting",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc453_a": {
+    "problem-name": "A - Trimo",
+    "tags": [
+      "implementation",
+      "string"
+    ]
+  },
+  "abc453_b": {
+    "problem-name": "B - Sensor Data Logging",
+    "tags": [
+      "implementation",
+      "simulation"
+    ]
+  },
+  "abc453_c": {
+    "problem-name": "C - Sneaking Glances",
+    "tags": [
+      "bitwise",
+      "bitwise:brute-force",
+      "brute-force",
+      "maximization",
+      "overflow",
+      "simulation"
+    ]
+  },
+  "abc453_d": {
+    "problem-name": "D - Go Straight",
+    "tags": [
+      "breadth-first-search",
+      "depth-first-search",
+      "adjacency-list",
+      "queue",
+      "directed-graph",
+      "graph",
+      "grid"
+    ]
+  },
+  "abc453_e": {
+    "problem-name": "E - Team Division",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "counting",
+      "interval"
+    ]
+  },
+  "abc453_f": {
+    "problem-name": "F - Avoid Division",
+    "tags": [
+      "depth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:tree-centroid",
+      "greedy",
+      "adjacency-list",
+      "heap",
+      "heap:priority-queue",
+      "construction",
+      "multiple-test-cases",
+      "tree"
+    ]
+  },
+  "abc453_g": {
+    "problem-name": "G - Copy Query",
+    "tags": [
+      "persistent-data-structure",
+      "segment-tree",
+      "segment-tree:persistent",
+      "query",
+      "query:dynamic",
+      "query:range",
+      "sequence"
+    ]
+  },
+  "abc454_a": {
+    "problem-name": "A - Closed interval",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc454_b": {
+    "problem-name": "B - Mapping",
+    "tags": [
+      "set"
+    ]
+  },
+  "abc454_c": {
+    "problem-name": "C - Straw Millionaire",
+    "tags": [
+      "breadth-first-search",
+      "adjacency-list",
+      "queue",
+      "directed-graph",
+      "graph"
+    ]
+  },
+  "abc454_d": {
+    "problem-name": "D - (xx)",
+    "tags": [
+      "invariant",
+      "stack",
+      "multiple-test-cases",
+      "string"
+    ]
+  },
+  "abc454_e": {
+    "problem-name": "E - LRUD Moving",
+    "tags": [
+      "casework",
+      "parity",
+      "recursion",
+      "construction",
+      "grid",
+      "multiple-test-cases"
+    ]
+  },
+  "abc454_f": {
+    "problem-name": "F - Make it Palindrome 2",
+    "tags": [
+      "greedy",
+      "imos-method",
+      "math",
+      "modular-arithmetic",
+      "sorting",
+      "minimization",
+      "multiple-test-cases",
+      "palindrome",
+      "sequence"
+    ]
+  },
+  "abc454_g": {
+    "problem-name": "G - Mode in the Subtree",
+    "tags": [
+      "depth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:euler-tour",
+      "graph-algorithm:heavy-light-decomposition",
+      "modular-arithmetic",
+      "small-to-large",
+      "adjacency-list",
+      "overflow",
+      "tree"
+    ]
+  },
+  "abc455_a": {
+    "problem-name": "A - 455",
+    "tags": [
+      "casework"
+    ]
+  },
+  "abc455_b": {
+    "problem-name": "B - Spiral Galaxy",
+    "tags": [
+      "brute-force",
+      "counting",
+      "grid"
+    ]
+  },
+  "abc455_c": {
+    "problem-name": "C - Vanish",
+    "tags": [
+      "greedy",
+      "run-length-encoding",
+      "sorting",
+      "map",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc455_d": {
+    "problem-name": "D - Card Pile Query",
+    "tags": [
+      "linked-list",
+      "query",
+      "simulation"
+    ]
+  },
+  "abc455_e": {
+    "problem-name": "E - Unbalanced ABC Substrings",
+    "tags": [
+      "combinatorics",
+      "combinatorics:inclusion-exclusion",
+      "prefix-sum",
+      "map",
+      "counting",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc455_f": {
+    "problem-name": "F - Merge Slimes 2",
+    "tags": [
+      "contribution-technique",
+      "math",
+      "modular-arithmetic",
+      "segment-tree",
+      "segment-tree:lazy",
+      "minimization",
+      "query",
+      "query:dynamic",
+      "query:range",
+      "sequence"
+    ]
+  },
+  "abc455_g": {
+    "problem-name": "G - Balanced Subarrays",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "prefix-sum",
+      "randomized-algorithm",
+      "two-pointers",
+      "zobrist-hash",
+      "map",
+      "counting",
+      "multiple-test-cases",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc456_a": {
+    "problem-name": "A - Dice",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc456_b": {
+    "problem-name": "B - 456",
+    "tags": [
+      "brute-force",
+      "probability"
+    ]
+  },
+  "abc456_c": {
+    "problem-name": "C - Not Adjacent",
+    "tags": [
+      "combinatorics",
+      "math",
+      "modular-arithmetic",
+      "counting",
+      "overflow",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc456_d": {
+    "problem-name": "D - Not Adjacent 2",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "modular-arithmetic",
+      "counting",
+      "string",
+      "subsequence"
+    ]
+  },
+  "abc456_e": {
+    "problem-name": "E - Endless Holidays",
+    "tags": [
+      "depth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:topological-sort",
+      "adjacency-list",
+      "cycle",
+      "directed-graph",
+      "graph",
+      "multiple-test-cases",
+      "undirected-graph"
+    ]
+  },
+  "abc456_f": {
+    "problem-name": "F - Plan Holidays",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:dp-optimization",
+      "prefix-sum",
+      "sliding-window",
+      "matrix",
+      "segment-tree",
+      "swag",
+      "minimization",
+      "multiple-test-cases",
+      "sequence"
+    ]
+  },
+  "abc456_g": {
+    "problem-name": "G - Count Holidays",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "combinatorics:inclusion-exclusion",
+      "math",
+      "modular-arithmetic",
+      "polynomial-algorithm",
+      "polynomial-algorithm:formal-power-series",
+      "counting",
+      "polynomial",
+      "string"
+    ]
+  },
+  "abc457_a": {
+    "problem-name": "A - Array",
+    "tags": [
+      "sequence"
+    ]
+  },
+  "abc457_b": {
+    "problem-name": "B - Arrays",
+    "tags": [
+      "sequence"
+    ]
+  },
+  "abc457_c": {
+    "problem-name": "C - Long Sequence",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "sequence"
+    ]
+  },
+  "abc457_d": {
+    "problem-name": "D - Raise Minimum",
+    "tags": [
+      "binary-search",
+      "parametric-search",
+      "maximization",
+      "overflow",
+      "sequence"
+    ]
+  },
+  "abc457_e": {
+    "problem-name": "E - Crossing Table Cloth",
+    "tags": [
+      "binary-search",
+      "casework",
+      "greedy",
+      "sorting",
+      "set",
+      "interval",
+      "query",
+      "query:static"
+    ]
+  },
+  "abc457_f": {
+    "problem-name": "F - Second Gap",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "dynamic-programming:dp-optimization",
+      "dynamic-programming:insertion-dp",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "segment-tree",
+      "segment-tree:lazy",
+      "counting",
+      "permutation"
+    ]
+  },
+  "abc457_g": {
+    "problem-name": "G - Catch All Apples",
+    "tags": [
+      "binary-search",
+      "dynamic-programming",
+      "dynamic-programming:longest-increasing-subsequence",
+      "math",
+      "sorting",
+      "minimization",
+      "subsequence"
+    ]
+  },
+  "abc458_a": {
+    "problem-name": "A - Chompers",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc458_b": {
+    "problem-name": "B - Count Adjacent Cells",
+    "tags": [
+      "casework",
+      "implementation",
+      "grid"
+    ]
+  },
+  "abc458_c": {
+    "problem-name": "C - C Stands for Center",
+    "tags": [
+      "math",
+      "counting",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc458_d": {
+    "problem-name": "D - Chalkboard Median",
+    "tags": [
+      "heap",
+      "heap:priority-queue",
+      "median",
+      "query",
+      "query:dynamic"
+    ]
+  },
+  "abc458_e": {
+    "problem-name": "E - Count 123",
+    "tags": [
+      "casework",
+      "combinatorics",
+      "combinatorics:combination",
+      "combinatorics:stars-and-bars",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "counting",
+      "sequence"
+    ]
+  },
+  "abc458_f": {
+    "problem-name": "F - Critical Misread",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "matrix-exponentiation",
+      "modular-arithmetic",
+      "string-algorithm",
+      "string-algorithm:aho-corasick",
+      "string-algorithm:finite-automaton",
+      "matrix",
+      "trie",
+      "counting",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc458_g": {
+    "problem-name": "G - Children Yearn for the Evil Kindergarten",
+    "tags": [
+      "binary-search",
+      "dynamic-programming",
+      "dynamic-programming:slope-trick",
+      "parametric-search",
+      "deque",
+      "maximization",
+      "multiple-test-cases"
+    ]
+  },
+  "abc459_a": {
+    "problem-name": "A - Hell, World!",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc459_b": {
+    "problem-name": "B - 459",
+    "tags": [
+      "implementation",
+      "string"
+    ]
+  },
+  "abc459_c": {
+    "problem-name": "C - Drop Blocks",
+    "tags": [
+      "ad-hoc",
+      "query",
+      "query:dynamic",
+      "simulation"
+    ]
+  },
+  "abc459_d": {
+    "problem-name": "D - Adjacent Distinct String",
+    "tags": [
+      "greedy",
+      "construction",
+      "multiple-test-cases",
+      "string"
+    ]
+  },
+  "abc459_e": {
+    "problem-name": "E - Select from Subtrees",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "depth-first-search",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "adjacency-list",
+      "counting",
+      "tree"
+    ]
+  },
+  "abc459_f": {
+    "problem-name": "F - -1, +1",
+    "tags": [
+      "greedy",
+      "math",
+      "monotonic-stack",
+      "minimization",
+      "multiple-test-cases",
+      "sequence"
+    ]
+  },
+  "abc459_g": {
+    "problem-name": "G - Golf 2",
+    "tags": [
+      "brute-force",
+      "casework",
+      "geometry",
+      "geometry:convexity",
+      "math",
+      "number-theory",
+      "number-theory:diophantine-equation",
+      "number-theory:extended-gcd",
+      "number-theory:gcd",
+      "parity",
+      "minimization",
+      "multiple-test-cases"
+    ]
+  },
+  "abc460_a": {
+    "problem-name": "A - Mod While Positive",
+    "tags": [
+      "modular-arithmetic",
+      "simulation"
+    ]
+  },
+  "abc460_b": {
+    "problem-name": "B - Two Rings",
+    "tags": [
+      "geometry",
+      "geometry:circle-intersection",
+      "floating-point",
+      "multiple-test-cases"
+    ]
+  },
+  "abc460_c": {
+    "problem-name": "C - Sushi",
+    "tags": [
+      "greedy",
+      "sorting",
+      "two-pointers",
+      "maximization"
+    ]
+  },
+  "abc460_d": {
+    "problem-name": "D - Repeatedly Repainting",
+    "tags": [
+      "breadth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:multi-source-bfs",
+      "parity",
+      "queue",
+      "grid",
+      "periodicity"
+    ]
+  },
+  "abc460_e": {
+    "problem-name": "E - x + y ≡ x + y",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:gcd",
+      "counting",
+      "multiple-test-cases",
+      "overflow"
+    ]
+  },
+  "abc460_f": {
+    "problem-name": "F - Farthest Pair Query",
+    "tags": [
+      "doubling",
+      "graph-algorithm",
+      "graph-algorithm:euler-tour",
+      "graph-algorithm:lowest-common-ancestor",
+      "graph-algorithm:tree-diameter",
+      "adjacency-list",
+      "segment-tree",
+      "sparse-table",
+      "maximization",
+      "query",
+      "query:dynamic",
+      "tree"
+    ]
+  },
+  "abc460_g": {
+    "problem-name": "G - Vertex Flip Query",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:rerooting-dp",
+      "dynamic-programming:tree-dp",
+      "graph-algorithm",
+      "graph-algorithm:heavy-light-decomposition",
+      "adjacency-list",
+      "top-tree",
+      "connected-components",
+      "query",
+      "query:dynamic",
+      "tree"
+    ]
+  },
+  "abc461_a": {
+    "problem-name": "A - Armor",
+    "tags": [
+      "casework"
+    ]
+  },
+  "abc461_b": {
+    "problem-name": "B - The Honest Woodcutters",
+    "tags": [
+      "permutation"
+    ]
+  },
+  "abc461_c": {
+    "problem-name": "C - Variety",
+    "tags": [
+      "greedy",
+      "sorting",
+      "maximization",
+      "overflow"
+    ]
+  },
+  "abc461_d": {
+    "problem-name": "D - Count Subgrid Sum = K",
+    "tags": [
+      "prefix-sum",
+      "two-pointers",
+      "counting",
+      "grid"
+    ]
+  },
+  "abc461_e": {
+    "problem-name": "E - E-liter",
+    "tags": [
+      "fenwick-tree",
+      "grid",
+      "overflow",
+      "query",
+      "query:dynamic"
+    ]
+  },
+  "abc461_f": {
+    "problem-name": "F - Total Product is N",
+    "tags": [
+      "combinatorics",
+      "combinatorics:permutation",
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:divisor",
+      "counting"
+    ]
+  },
+  "abc461_g": {
+    "problem-name": "G - Graph Problem 2026",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:dinic",
+      "graph-algorithm:maximum-flow",
+      "graph-algorithm:min-cut",
+      "linear-programming",
+      "adjacency-list",
+      "bipartite-graph",
+      "graph",
+      "maximization",
+      "undirected-graph"
+    ]
+  },
+  "abc462_a": {
+    "problem-name": "A - Secret Numbers",
+    "tags": [
+      "implementation",
+      "string"
+    ]
+  },
+  "abc462_b": {
+    "problem-name": "B - Gift",
+    "tags": [
+      "implementation"
+    ]
+  },
+  "abc462_c": {
+    "problem-name": "C - Not Covered Points",
+    "tags": [
+      "sorting"
+    ]
+  },
+  "abc462_d": {
+    "problem-name": "D - Accomplice",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "imos-method",
+      "counting",
+      "interval",
+      "overflow"
+    ]
+  },
+  "abc462_e": {
+    "problem-name": "E - Alternating Costs",
+    "tags": [
+      "casework",
+      "math",
+      "parity",
+      "minimization",
+      "multiple-test-cases",
+      "symmetry"
+    ]
+  },
+  "abc462_f": {
+    "problem-name": "F - More ABC",
+    "tags": [
+      "dynamic-programming",
+      "minimization",
+      "multiple-test-cases",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc462_g": {
+    "problem-name": "G - Completely Wrong",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "combinatorics:inclusion-exclusion",
+      "combinatorics:permutation",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "polynomial-algorithm",
+      "polynomial-algorithm:convolution",
+      "polynomial-algorithm:divide-and-conquer-ntt",
+      "polynomial-algorithm:number-theoretic-transform",
+      "counting",
+      "permutation",
+      "polynomial",
+      "probability"
+    ]
+  },
+  "abc463_a": {
+    "problem-name": "A - 16:9",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc463_b": {
+    "problem-name": "B - Train Reservation",
+    "tags": [
+      "implementation",
+      "string"
+    ]
+  },
+  "abc463_c": {
+    "problem-name": "C - Tallest at the Moment",
+    "tags": [
+      "binary-search",
+      "monotonic-stack",
+      "query",
+      "query:static"
+    ]
+  },
+  "abc463_d": {
+    "problem-name": "D - Maximize the Gap",
+    "tags": [
+      "binary-search",
+      "greedy",
+      "interval-scheduling",
+      "parametric-search",
+      "sorting",
+      "interval",
+      "maximization"
+    ]
+  },
+  "abc463_e": {
+    "problem-name": "E - Roads and Gates",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:dijkstra",
+      "graph-algorithm:shortest-path",
+      "adjacency-list",
+      "heap",
+      "heap:priority-queue",
+      "directed-graph",
+      "graph",
+      "minimization",
+      "undirected-graph",
+      "weighted-graph"
+    ]
+  },
+  "abc463_f": {
+    "problem-name": "F - Senshuraku",
+    "tags": [
+      "casework",
+      "combinatorics",
+      "combinatorics:combination",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "probability"
+    ]
+  },
+  "abc463_g": {
+    "problem-name": "G - Random Walk Distance",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "math",
+      "mo-algorithm",
+      "modular-arithmetic",
+      "expected-value",
+      "multiple-test-cases",
+      "offline-processing"
+    ]
+  },
+  "abc464_a": {
+    "problem-name": "A - Decisive Battle",
+    "tags": [
+      "implementation",
+      "string"
+    ]
+  },
+  "abc464_b": {
+    "problem-name": "B - Crop",
+    "tags": [
+      "implementation",
+      "grid",
+      "simulation"
+    ]
+  },
+  "abc464_c": {
+    "problem-name": "C - Plumage Palette",
+    "tags": [
+      "implementation",
+      "simulation"
+    ]
+  },
+  "abc464_d": {
+    "problem-name": "D - Celester",
+    "tags": [
+      "dynamic-programming",
+      "maximization",
+      "multiple-test-cases",
+      "overflow",
+      "string"
+    ]
+  },
+  "abc464_e": {
+    "problem-name": "E - Fill-Rect Query",
+    "tags": [
+      "imos-method",
+      "prefix-sum",
+      "prefix-sum:two-dimensional",
+      "grid"
+    ]
+  },
+  "abc464_f": {
+    "problem-name": "F - Random Vault Heist",
+    "tags": [
+      "binary-search",
+      "combinatorics",
+      "combinatorics:combination",
+      "meet-in-the-middle",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "prefix-sum",
+      "sorting",
+      "two-pointers",
+      "expected-value"
+    ]
+  },
+  "abc464_g": {
+    "problem-name": "G - Celester 2",
+    "tags": [
+      "greedy",
+      "sorting",
+      "heap",
+      "heap:priority-queue",
+      "linked-list",
+      "maximization",
+      "multiple-test-cases",
+      "string"
+    ]
+  },
+  "abc465_a": {
+    "problem-name": "A - Supermajority",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc465_b": {
+    "problem-name": "B - Parking 2",
+    "tags": [
+      "implementation"
+    ]
+  },
+  "abc465_c": {
+    "problem-name": "C - Reverse Permutation",
+    "tags": [
+      "parity",
+      "deque",
+      "sequence",
+      "simulation"
+    ]
+  },
+  "abc465_d": {
+    "problem-name": "D - X to Y",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:lowest-common-ancestor",
+      "minimization",
+      "multiple-test-cases",
+      "tree"
+    ]
+  },
+  "abc465_e": {
+    "problem-name": "E - Digit Circus",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:bit-dp",
+      "dynamic-programming:counting-dp",
+      "dynamic-programming:digit-dp",
+      "modular-arithmetic",
+      "counting"
+    ]
+  },
+  "abc465_f": {
+    "problem-name": "F - Sjeltzer?",
+    "tags": [
+      "combinatorics",
+      "combinatorics:inclusion-exclusion",
+      "prefix-sum",
+      "query",
+      "query:static"
+    ]
+  },
+  "abc465_g": {
+    "problem-name": "G - Sum of Mex of Mod of Linear",
+    "tags": [
+      "coordinate-compression",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:extended-gcd",
+      "number-theory:gcd",
+      "number-theory:modular-inverse",
+      "prefix-sum",
+      "set",
+      "interval",
+      "mex",
+      "query",
+      "query:dynamic",
+      "sequence"
+    ]
+  },
+  "abc466_a": {
+    "problem-name": "A - Compromise",
+    "tags": [
+      "brute-force"
+    ]
+  },
+  "abc466_b": {
+    "problem-name": "B - Representative Balls",
+    "tags": [
+      "implementation"
+    ]
+  },
+  "abc466_c": {
+    "problem-name": "C - Count Close Pairs",
+    "tags": [
+      "two-pointers",
+      "counting",
+      "interactive"
+    ]
+  },
+  "abc466_d": {
+    "problem-name": "D - Placing Rooks",
+    "tags": [
+      "implementation",
+      "reverse-thinking",
+      "grid",
+      "simulation"
+    ]
+  },
+  "abc466_e": {
+    "problem-name": "E - Range Flip",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:ear-dp",
+      "interval",
+      "maximization",
+      "sequence"
+    ]
+  },
+  "abc466_f": {
+    "problem-name": "F - Many Mod Calculation",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "heap",
+      "heap:priority-queue",
+      "counting",
+      "multiple-test-cases",
+      "simulation"
+    ]
+  },
+  "abc466_g": {
+    "problem-name": "G - Segment Sum Constraints",
+    "tags": [
+      "bitwise",
+      "bitwise:brute-force",
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "dynamic-programming:digit-dp",
+      "modular-arithmetic",
+      "prefix-sum",
+      "hash-table",
+      "counting",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc467_a": {
+    "problem-name": "A - Obesity",
+    "tags": [
+      "math",
+      "floating-point"
+    ]
+  },
+  "abc467_b": {
+    "problem-name": "B - Keep the Change",
+    "tags": [
+      "implementation"
+    ]
+  },
+  "abc467_c": {
+    "problem-name": "C - Adjacent Sums (easy)",
+    "tags": [
+      "brute-force",
+      "modular-arithmetic",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc467_d": {
+    "problem-name": "D - Concentric Circles",
+    "tags": [
+      "geometry",
+      "geometry:line-intersection",
+      "math",
+      "number-theory",
+      "number-theory:gcd",
+      "multiple-test-cases"
+    ]
+  },
+  "abc467_e": {
+    "problem-name": "E - Adjacent Sums (hard)",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "sorting",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc467_f": {
+    "problem-name": "F - Email Scheduling Optimization",
+    "tags": [
+      "coordinate-compression",
+      "greedy",
+      "sorting",
+      "segment-tree",
+      "minimization",
+      "offline-processing",
+      "query",
+      "query:dynamic"
+    ]
+  },
+  "abc467_g": {
+    "problem-name": "G - Many Sweets Problem",
+    "tags": [
+      "binary-search",
+      "greedy",
+      "fenwick-tree",
+      "segment-tree",
+      "wavelet-matrix",
+      "minimization",
+      "query",
+      "query:dynamic",
+      "query:range",
+      "sequence"
+    ]
+  },
+  "abc468_a": {
+    "problem-name": "A - Maximal Value",
+    "tags": [
+      "brute-force",
+      "sequence"
+    ]
+  },
+  "abc468_b": {
+    "problem-name": "B - Corridor Watch",
+    "tags": [
+      "brute-force",
+      "string"
+    ]
+  },
+  "abc468_c": {
+    "problem-name": "C - Between P and Q",
+    "tags": [
+      "brute-force",
+      "brute-force:permutation",
+      "counting",
+      "lexicographical-order",
+      "permutation"
+    ]
+  },
+  "abc468_d": {
+    "problem-name": "D - Pre-Palindrome",
+    "tags": [
+      "brute-force",
+      "counting",
+      "palindrome",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc468_e": {
+    "problem-name": "E - Sum of Average",
+    "tags": [
+      "contribution-technique",
+      "fast-exponentiation",
+      "math",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:fermat-little-theorem",
+      "number-theory:modular-inverse",
+      "prefix-sum",
+      "counting",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc468_f": {
+    "problem-name": "F - Chmax",
+    "tags": [
+      "binary-search",
+      "dynamic-programming",
+      "dynamic-programming:dp-optimization",
+      "dynamic-programming:longest-increasing-subsequence",
+      "segment-tree",
+      "maximization",
+      "permutation",
+      "subsequence"
+    ]
+  },
+  "abc468_g": {
+    "problem-name": "G - Restricted Permutation",
+    "tags": [
+      "combinatorics",
+      "combinatorics:permutation",
+      "dynamic-programming",
+      "dynamic-programming:counting-dp",
+      "modular-arithmetic",
+      "polynomial-algorithm",
+      "polynomial-algorithm:formal-power-series",
+      "counting",
+      "permutation",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc469_a": {
+    "problem-name": "A - Train Car",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc469_b": {
+    "problem-name": "B - Isolated Seats",
+    "tags": [
+      "brute-force",
+      "implementation",
+      "string"
+    ]
+  },
+  "abc469_c": {
+    "problem-name": "C - Cantrip",
+    "tags": [
+      "casework",
+      "invariant",
+      "math",
+      "string"
+    ]
+  },
+  "abc469_d": {
+    "problem-name": "D - The Big Two",
+    "tags": [
+      "casework",
+      "counting"
+    ]
+  },
+  "abc469_e": {
+    "problem-name": "E - Pro Exam Eligibility",
+    "tags": [
+      "binary-search",
+      "math",
+      "parametric-search",
+      "prefix-sum",
+      "two-pointers",
+      "floating-point",
+      "maximization",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc469_f": {
+    "problem-name": "F - GCD Maximum Spanning Tree",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:kruskal",
+      "graph-algorithm:minimum-spanning-tree",
+      "number-theory",
+      "number-theory:divisor",
+      "number-theory:gcd",
+      "union-find",
+      "complete-graph",
+      "graph",
+      "maximization",
+      "sequence",
+      "undirected-graph",
+      "weighted-graph"
+    ]
+  },
+  "abc469_g": {
+    "problem-name": "G - K-nacci Operations",
+    "tags": [
+      "fast-exponentiation",
+      "math",
+      "matrix-exponentiation",
+      "modular-arithmetic",
+      "matrix",
+      "periodicity",
+      "string"
+    ]
+  },
+  "abc470_a": {
+    "problem-name": "A - Fizz",
+    "tags": [
+      "implementation"
+    ]
+  },
+  "abc470_b": {
+    "problem-name": "B - Monocolor",
+    "tags": [
+      "math",
+      "minimization"
+    ]
+  },
+  "abc470_c": {
+    "problem-name": "C - Inc, Dec, Xor",
+    "tags": [
+      "bitwise",
+      "query",
+      "query:dynamic",
+      "sequence",
+      "simulation"
+    ]
+  },
+  "abc470_d": {
+    "problem-name": "D - Inverse and Swap",
+    "tags": [
+      "implementation",
+      "permutation",
+      "query"
+    ]
+  },
+  "abc470_e": {
+    "problem-name": "E - Concentration",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:expected-value-dp",
+      "dynamic-programming:memoization",
+      "expected-value",
+      "floating-point",
+      "maximization"
+    ]
+  },
+  "abc470_f": {
+    "problem-name": "F - Googol Swaps",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "combinatorics:permutation",
+      "modular-arithmetic",
+      "parity",
+      "union-find",
+      "connected-components",
+      "counting",
+      "graph",
+      "permutation",
+      "string",
+      "undirected-graph"
+    ]
+  },
+  "abc470_g": {
+    "problem-name": "G - ΣШX",
+    "tags": [
+      "binary-search",
+      "contribution-technique",
+      "map",
+      "odt",
+      "segment-tree",
+      "segment-tree:lazy",
+      "interval",
+      "mex",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc471_a": {
+    "problem-name": "A - Nine or Nein",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc471_b": {
+    "problem-name": "B - Survey Tabulation",
+    "tags": [
+      "brute-force",
+      "implementation",
+      "map",
+      "string"
+    ]
+  },
+  "abc471_c": {
+    "problem-name": "C - Cookies and Greedy Takahashi",
+    "tags": [
+      "sorting",
+      "two-pointers",
+      "set",
+      "simulation"
+    ]
+  },
+  "abc471_d": {
+    "problem-name": "D - Chargers",
+    "tags": [
+      "greedy",
+      "math",
+      "heap",
+      "heap:priority-queue",
+      "query",
+      "query:dynamic"
+    ]
+  },
+  "abc471_e": {
+    "problem-name": "E - Sum of Square of Sum",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "contribution-technique",
+      "math",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "counting",
+      "expected-value"
+    ]
+  },
+  "abc471_f": {
+    "problem-name": "F - Concat (maximize)",
+    "tags": [
+      "greedy",
+      "math",
+      "sorting",
+      "lexicographical-order",
+      "maximization",
+      "string"
+    ]
+  },
+  "abc471_g": {
+    "problem-name": "G - Caeser Syllables",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "polynomial-algorithm",
+      "polynomial-algorithm:convolution",
+      "polynomial-algorithm:number-theoretic-transform",
+      "polynomial",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc472_a": {
+    "problem-name": "A - A",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc472_b": {
+    "problem-name": "B - Break a Stick",
+    "tags": [
+      "brute-force",
+      "prefix-sum",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc472_c": {
+    "problem-name": "C - On a Diet",
+    "tags": [
+      "sliding-window",
+      "sequence",
+      "simulation"
+    ]
+  },
+  "abc472_d": {
+    "problem-name": "D - Bomber Mad",
+    "tags": [
+      "breadth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:multi-source-bfs",
+      "queue",
+      "grid"
+    ]
+  },
+  "abc472_e": {
+    "problem-name": "E - Odd Cycle",
+    "tags": [
+      "depth-first-search",
+      "graph-algorithm",
+      "adjacency-list",
+      "bipartite-graph",
+      "construction",
+      "cycle",
+      "graph",
+      "multiple-test-cases",
+      "undirected-graph"
+    ]
+  },
+  "abc472_f": {
+    "problem-name": "F - Centroid of a Slice",
+    "tags": [
+      "geometry",
+      "geometry:area",
+      "prefix-sum",
+      "segment-tree",
+      "floating-point",
+      "overflow",
+      "query",
+      "query:static"
+    ]
+  },
+  "abc472_g": {
+    "problem-name": "G - Cascading Grid",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:dinic",
+      "graph-algorithm:maximum-flow",
+      "graph-algorithm:min-cut",
+      "graph",
+      "grid",
+      "maximization"
+    ]
+  },
+  "abc473_a": {
+    "problem-name": "A - Second Half Sum",
+    "tags": [
+      "sequence"
+    ]
+  },
+  "abc473_b": {
+    "problem-name": "B - Old Maid",
+    "tags": [
+      "implementation",
+      "parity",
+      "simulation"
+    ]
+  },
+  "abc473_c": {
+    "problem-name": "C - Change Schools",
+    "tags": [
+      "brute-force"
+    ]
+  },
+  "abc473_d": {
+    "problem-name": "D - Coefficient Stair",
+    "tags": [
+      "backtracking",
+      "brute-force",
+      "depth-first-search",
+      "recursion",
+      "lexicographical-order",
+      "sequence"
+    ]
+  },
+  "abc473_e": {
+    "problem-name": "E - K-Divisible Subarrays",
+    "tags": [
+      "greedy",
+      "interval-scheduling",
+      "modular-arithmetic",
+      "prefix-sum",
+      "map",
+      "interval",
+      "maximization",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc473_f": {
+    "problem-name": "F - A/AB Insertion",
+    "tags": [
+      "prefix-sum",
+      "segment-tree",
+      "segment-tree:lazy",
+      "query",
+      "query:dynamic",
+      "query:range",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc473_g": {
+    "problem-name": "G - Wipeout",
+    "tags": [
+      "combinatorics",
+      "combinatorics:stirling-number",
+      "greedy",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "polynomial-algorithm",
+      "polynomial-algorithm:convolution",
+      "polynomial-algorithm:divide-and-conquer-ntt",
+      "polynomial-algorithm:number-theoretic-transform",
+      "queue",
+      "polynomial",
+      "probability"
+    ]
+  },
+  "abc474_a": {
+    "problem-name": "A - Not X",
+    "tags": [
+      "casework"
+    ]
+  },
+  "abc474_b": {
+    "problem-name": "B - Exit Order",
+    "tags": [
+      "math",
+      "permutation"
+    ]
+  },
+  "abc474_c": {
+    "problem-name": "C - Remove and Append",
+    "tags": [
+      "reverse-thinking",
+      "permutation",
+      "sequence"
+    ]
+  },
+  "abc474_d": {
+    "problem-name": "D - Outweigh",
+    "tags": [
+      "math",
+      "construction"
+    ]
+  },
+  "abc474_e": {
+    "problem-name": "E - One Time Coupon",
+    "tags": [
+      "greedy",
+      "sorting",
+      "minimization",
+      "multiple-test-cases"
+    ]
+  },
+  "abc474_f": {
+    "problem-name": "F - Increment All Divisors",
+    "tags": [
+      "math",
+      "number-theory",
+      "number-theory:divisor",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc474_g": {
+    "problem-name": "G - LRUD Moving 2",
+    "tags": [
+      "invariant",
+      "math",
+      "parity",
+      "construction",
+      "grid",
+      "multiple-test-cases"
+    ]
+  },
+  "abc475_a": {
+    "problem-name": "A - mnclr",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc475_b": {
+    "problem-name": "B - Change",
+    "tags": [
+      "math",
+      "modular-arithmetic",
+      "simulation"
+    ]
+  },
+  "abc475_c": {
+    "problem-name": "C - Walk the Line",
+    "tags": [
+      "brute-force",
+      "prefix-sum",
+      "two-pointers",
+      "interval",
+      "maximization"
+    ]
+  },
+  "abc475_d": {
+    "problem-name": "D - Alphametic Prime",
+    "tags": [
+      "brute-force",
+      "number-theory",
+      "number-theory:prime",
+      "number-theory:sieve",
+      "string"
+    ]
+  },
+  "abc475_e": {
+    "problem-name": "E - Quiz Competition: Qualifiers",
+    "tags": [
+      "ad-hoc",
+      "heap",
+      "heap:priority-queue",
+      "multiset",
+      "trie",
+      "lexicographical-order",
+      "query",
+      "query:dynamic",
+      "string"
+    ]
+  },
+  "abc475_f": {
+    "problem-name": "F - Rectangle Filling",
+    "tags": [
+      "brute-force",
+      "prefix-sum",
+      "counting",
+      "grid"
+    ]
+  },
+  "abc475_g": {
+    "problem-name": "G - Has Many Divisors",
+    "tags": [
+      "backtracking",
+      "brute-force",
+      "number-theory",
+      "number-theory:divisor",
+      "number-theory:prime",
+      "maximization",
+      "multiple-test-cases"
+    ]
+  },
+  "abc476_a": {
+    "problem-name": "A - Appender",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc476_b": {
+    "problem-name": "B - Wild Card",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc476_c": {
+    "problem-name": "C - Third Largest Number",
+    "tags": [
+      "sorting",
+      "sequence"
+    ]
+  },
+  "abc476_d": {
+    "problem-name": "D - Automat",
+    "tags": [
+      "binary-search",
+      "greedy",
+      "prefix-sum",
+      "sorting",
+      "two-pointers",
+      "maximization"
+    ]
+  },
+  "abc476_e": {
+    "problem-name": "E - Min-Max Swap",
+    "tags": [
+      "segment-tree",
+      "interval",
+      "permutation",
+      "sequence",
+      "simulation"
+    ]
+  },
+  "abc476_f": {
+    "problem-name": "F - Chebyshev Cafe",
+    "tags": [
+      "contribution-technique",
+      "imos-method",
+      "math",
+      "modular-arithmetic",
+      "prefix-sum",
+      "prefix-sum:two-dimensional",
+      "grid"
+    ]
+  },
+  "abc476_g": {
+    "problem-name": "G - Increasing Popcount",
+    "tags": [
+      "bitwise",
+      "combinatorics",
+      "combinatorics:combination",
+      "dynamic-programming",
+      "math",
+      "dag",
+      "directed-graph",
+      "graph",
+      "minimization",
+      "multiple-test-cases"
+    ]
+  },
+  "abc477_a": {
+    "problem-name": "A - Traffic Light",
+    "tags": [
+      "casework"
+    ]
+  },
+  "abc477_b": {
+    "problem-name": "B - Standing Outliers",
+    "tags": [
+      "brute-force"
+    ]
+  },
+  "abc477_c": {
+    "problem-name": "C - Range Search Query",
+    "tags": [
+      "prefix-sum",
+      "query",
+      "query:range",
+      "query:static",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc477_d": {
+    "problem-name": "D - Masking Tape",
+    "tags": [
+      "reverse-thinking",
+      "hash-table",
+      "offline-processing",
+      "query"
+    ]
+  },
+  "abc477_e": {
+    "problem-name": "E - Wheel Distance",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:dijkstra",
+      "graph-algorithm:shortest-path",
+      "prefix-sum",
+      "adjacency-list",
+      "heap",
+      "heap:priority-queue",
+      "graph",
+      "query",
+      "query:static",
+      "undirected-graph",
+      "weighted-graph"
+    ]
+  },
+  "abc477_f": {
+    "problem-name": "F - Count Cells in a Window",
+    "tags": [
+      "geometry",
+      "geometry:sweep-line",
+      "prefix-sum",
+      "segment-tree",
+      "segment-tree:lazy",
+      "grid",
+      "interval",
+      "offline-processing",
+      "query",
+      "query:static"
+    ]
+  },
+  "abc477_g": {
+    "problem-name": "G - Frequency Query on Tree",
+    "tags": [
+      "depth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:euler-tour",
+      "graph-algorithm:lowest-common-ancestor",
+      "mo-algorithm",
+      "parity",
+      "adjacency-list",
+      "offline-processing",
+      "query",
+      "query:path",
+      "query:static",
+      "tree"
+    ]
+  },
+  "abc478_a": {
+    "problem-name": "A - Grapes",
+    "tags": [
+      "math",
+      "simulation"
+    ]
+  },
+  "abc478_b": {
+    "problem-name": "B - Topping",
+    "tags": [
+      "brute-force",
+      "maximization"
+    ]
+  },
+  "abc478_c": {
+    "problem-name": "C - Sort Subarray",
+    "tags": [
+      "sorting",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc478_d": {
+    "problem-name": "D - Range Set Insertion Query",
+    "tags": [
+      "sorting",
+      "interval",
+      "offline-processing",
+      "query",
+      "query:range"
+    ]
+  },
+  "abc478_e": {
+    "problem-name": "E - lt and le",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:strongly-connected-components",
+      "graph-algorithm:topological-sort",
+      "adjacency-list",
+      "construction",
+      "dag",
+      "directed-graph",
+      "graph",
+      "sequence"
+    ]
+  },
+  "abc478_f": {
+    "problem-name": "F - Min-First Search",
+    "tags": [
+      "combinatorics",
+      "modular-arithmetic",
+      "counting",
+      "permutation",
+      "tree"
+    ]
+  },
+  "abc478_g": {
+    "problem-name": "G - Division Point Hull",
+    "tags": [
+      "divide-and-conquer",
+      "geometry",
+      "geometry:area",
+      "geometry:arg-sort",
+      "geometry:convex-hull",
+      "geometry:minkowski-sum",
+      "sorting"
+    ]
+  },
+  "abc479_a": {
+    "problem-name": "A - Odd Index Sum",
+    "tags": [
+      "sequence"
+    ]
+  },
+  "abc479_b": {
+    "problem-name": "B - Longest Rainy Streak",
+    "tags": [
+      "implementation",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc479_c": {
+    "problem-name": "C - Bento Packing",
+    "tags": [
+      "bitwise",
+      "bitwise:brute-force",
+      "brute-force",
+      "maximization"
+    ]
+  },
+  "abc479_d": {
+    "problem-name": "D - Back and Forth Distance",
+    "tags": [
+      "casework",
+      "minimization",
+      "query",
+      "query:static",
+      "symmetry"
+    ]
+  },
+  "abc479_e": {
+    "problem-name": "E - Cut and Add",
+    "tags": [
+      "breadth-first-search",
+      "imos-method",
+      "adjacency-list",
+      "queue",
+      "connected-components",
+      "tree"
+    ]
+  },
+  "abc479_f": {
+    "problem-name": "F - Narrow Passage",
+    "tags": [
+      "contribution-technique",
+      "inversion-count",
+      "sorting",
+      "fenwick-tree",
+      "minimization"
+    ]
+  },
+  "abc479_g": {
+    "problem-name": "G - Tuning",
+    "tags": [
+      "geometry",
+      "math",
+      "number-theory",
+      "number-theory:gcd",
+      "sorting",
+      "arbitrary-precision",
+      "median",
+      "minimization",
+      "overflow"
+    ]
+  },
+  "abc480_a": {
+    "problem-name": "A - ADjacent",
+    "tags": [
+      "casework",
+      "grid"
+    ]
+  },
+  "abc480_b": {
+    "problem-name": "B - Invalid Vote",
+    "tags": [
+      "brute-force",
+      "implementation",
+      "string"
+    ]
+  },
+  "abc480_c": {
+    "problem-name": "C - Self-Stopping Shower",
+    "tags": [
+      "coordinate-compression",
+      "greedy",
+      "imos-method",
+      "sorting",
+      "interval",
+      "minimization"
+    ]
+  },
+  "abc480_d": {
+    "problem-name": "D - Concatenation of Prefixes",
+    "tags": [
+      "binary-search",
+      "prefix-sum",
+      "query",
+      "query:range",
+      "query:static",
+      "sequence"
+    ]
+  },
+  "abc480_e": {
+    "problem-name": "E - Product-Bounded Arithmetic Sequences",
+    "tags": [
+      "binary-search",
+      "brute-force",
+      "math",
+      "counting",
+      "overflow",
+      "sequence"
+    ]
+  },
+  "abc480_f": {
+    "problem-name": "F - Cake Cutting",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:bit-dp",
+      "invariant",
+      "modular-arithmetic",
+      "minimization"
+    ]
+  },
+  "abc480_g": {
+    "problem-name": "G - Zonal Score Minimization",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:dp-optimization",
+      "monotonic-stack",
+      "segment-tree",
+      "segment-tree:lazy",
+      "minimization",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc481_a": {
+    "problem-name": "A - Digits of A+B",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc481_b": {
+    "problem-name": "B - Polyline",
+    "tags": [
+      "brute-force",
+      "casework",
+      "sequence"
+    ]
+  },
+  "abc481_c": {
+    "problem-name": "C - Bank Accounts",
+    "tags": [
+      "implementation",
+      "map",
+      "query",
+      "query:dynamic",
+      "simulation",
+      "string"
+    ]
+  },
+  "abc481_d": {
+    "problem-name": "D - Autopilot",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:dijkstra",
+      "graph-algorithm:shortest-path",
+      "graph-algorithm:zero-one-bfs",
+      "adjacency-list",
+      "deque",
+      "heap",
+      "heap:priority-queue",
+      "directed-graph",
+      "graph",
+      "minimization",
+      "weighted-graph"
+    ]
+  },
+  "abc481_e": {
+    "problem-name": "E - Most Brilliant Starry Sky",
+    "tags": [
+      "geometry",
+      "geometry:arg-sort",
+      "sorting",
+      "two-pointers",
+      "floating-point",
+      "maximization",
+      "multiple-test-cases"
+    ]
+  },
+  "abc481_f": {
+    "problem-name": "F - Evil Shortest Path",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:dijkstra",
+      "graph-algorithm:shortest-path",
+      "modular-arithmetic",
+      "adjacency-list",
+      "heap",
+      "heap:priority-queue",
+      "directed-graph",
+      "graph",
+      "lexicographical-order",
+      "minimization"
+    ]
+  },
+  "abc481_g": {
+    "problem-name": "G - Half-Baked",
+    "tags": [
+      "divide-and-conquer",
+      "modular-arithmetic",
+      "polynomial-algorithm",
+      "polynomial-algorithm:convolution",
+      "polynomial-algorithm:divide-and-conquer-ntt",
+      "polynomial-algorithm:number-theoretic-transform",
+      "sorting",
+      "expected-value",
+      "polynomial",
+      "probability"
+    ]
+  },
+  "abc482_a": {
+    "problem-name": "A - Nigiri",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc482_b": {
+    "problem-name": "B - Blank Bingo",
+    "tags": [
+      "brute-force",
+      "implementation",
+      "grid",
+      "minimization"
+    ]
+  },
+  "abc482_c": {
+    "problem-name": "C - Band Count",
+    "tags": [
+      "binary-search",
+      "sorting",
+      "grid",
+      "query",
+      "query:range",
+      "query:static"
+    ]
+  },
+  "abc482_d": {
+    "problem-name": "D - Wannabe Zombie",
+    "tags": [
+      "casework",
+      "math",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc482_e": {
+    "problem-name": "E - Diameter Endpoint Colors",
+    "tags": [
+      "casework",
+      "depth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:tree-diameter",
+      "adjacency-list",
+      "connected-components",
+      "counting",
+      "tree"
+    ]
+  },
+  "abc482_f": {
+    "problem-name": "F - Mod M Divisor",
+    "tags": [
+      "graph-algorithm",
+      "graph-algorithm:shortest-path",
+      "graph-algorithm:zero-one-bfs",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:divisor",
+      "number-theory:prime",
+      "deque",
+      "directed-graph",
+      "graph",
+      "minimization",
+      "weighted-graph"
+    ]
+  },
+  "abc482_g": {
+    "problem-name": "G - Degree Harmony 2",
+    "tags": [
+      "linear-algebra",
+      "linear-algebra:gaussian-elimination",
+      "matroid",
+      "modular-arithmetic",
+      "randomized-algorithm",
+      "matrix",
+      "graph",
+      "maximization",
+      "multiple-test-cases",
+      "undirected-graph"
+    ]
+  },
+  "abc483_a": {
+    "problem-name": "A - Double-Sided Printing",
+    "tags": [
+      "casework",
+      "math"
+    ]
+  },
+  "abc483_b": {
+    "problem-name": "B - Flip Card Stack",
+    "tags": [
+      "implementation",
+      "simulation"
+    ]
+  },
+  "abc483_c": {
+    "problem-name": "C - Second Choice Election",
+    "tags": [
+      "implementation",
+      "simulation"
+    ]
+  },
+  "abc483_d": {
+    "problem-name": "D - Glitchy Robot",
+    "tags": [
+      "dynamic-programming",
+      "prefix-sum",
+      "maximization",
+      "sequence"
+    ]
+  },
+  "abc483_e": {
+    "problem-name": "E - Typo Pairs",
+    "tags": [
+      "combinatorics",
+      "combinatorics:inclusion-exclusion",
+      "sorting",
+      "two-pointers",
+      "hash-table",
+      "counting",
+      "string"
+    ]
+  },
+  "abc483_f": {
+    "problem-name": "F - Sum of Mod of Linear",
+    "tags": [
+      "imos-method",
+      "math",
+      "modular-arithmetic",
+      "query",
+      "query:static",
+      "sequence"
+    ]
+  },
+  "abc483_g": {
+    "problem-name": "G - Qualification",
+    "tags": [
+      "combinatorics",
+      "combinatorics:combination",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:modular-inverse",
+      "counting",
+      "expected-value",
+      "multiple-test-cases",
+      "permutation",
+      "probability",
+      "symmetry"
+    ]
+  },
+  "abc484_a": {
+    "problem-name": "A - Chocolate Bar Count",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc484_b": {
+    "problem-name": "B - Nineball",
+    "tags": [
+      "implementation",
+      "sorting"
+    ]
+  },
+  "abc484_c": {
+    "problem-name": "C - Move One Card",
+    "tags": [
+      "ad-hoc",
+      "sequence"
+    ]
+  },
+  "abc484_d": {
+    "problem-name": "D - Move One Card Left",
+    "tags": [
+      "ad-hoc",
+      "counting",
+      "sequence"
+    ]
+  },
+  "abc484_e": {
+    "problem-name": "E - Subsegment Sum Finder",
+    "tags": [
+      "binary-search",
+      "coordinate-compression",
+      "prefix-sum",
+      "fenwick-tree",
+      "order-statistics-tree",
+      "counting",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc484_f": {
+    "problem-name": "F - Make them monochrome",
+    "tags": [
+      "segment-tree",
+      "query",
+      "query:dynamic",
+      "query:range",
+      "sequence"
+    ]
+  },
+  "abc484_g": {
+    "problem-name": "G - Wildcard Construction",
+    "tags": [
+      "bitwise",
+      "dynamic-programming",
+      "dynamic-programming:bit-dp",
+      "dynamic-programming:counting-dp",
+      "modular-arithmetic",
+      "string-algorithm",
+      "string-algorithm:finite-automaton",
+      "counting",
+      "string"
+    ]
+  },
+  "abc485_a": {
+    "problem-name": "A - Same Side",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc485_b": {
+    "problem-name": "B - Faucets and Drains",
+    "tags": [
+      "brute-force",
+      "string"
+    ]
+  },
+  "abc485_c": {
+    "problem-name": "C - Different Neighbor",
+    "tags": [
+      "implementation",
+      "minimization",
+      "sequence"
+    ]
+  },
+  "abc485_d": {
+    "problem-name": "D - ABC|ABC|ABC",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:bit-dp",
+      "dynamic-programming:counting-dp",
+      "two-pointers",
+      "counting",
+      "string",
+      "subarray"
+    ]
+  },
+  "abc485_e": {
+    "problem-name": "E - Colorful Route",
+    "tags": [
+      "breadth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:shortest-path",
+      "adjacency-list",
+      "queue",
+      "directed-graph",
+      "graph",
+      "minimization"
+    ]
+  },
+  "abc485_f": {
+    "problem-name": "F - Big Bridge",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:knapsack-dp",
+      "reverse-thinking",
+      "maximization"
+    ]
+  },
+  "abc485_g": {
+    "problem-name": "G - Similar Adjacent Subarrays",
+    "tags": [
+      "brute-force",
+      "string-algorithm",
+      "lcp-array",
+      "sparse-table",
+      "suffix-array",
+      "counting",
+      "sequence",
+      "subarray"
+    ]
+  },
+  "abc486_a": {
+    "problem-name": "A - Phonetic Alphabet",
+    "tags": [
+      "string"
+    ]
+  },
+  "abc486_b": {
+    "problem-name": "B - Player Substitution",
+    "tags": [
+      "implementation",
+      "set",
+      "simulation"
+    ]
+  },
+  "abc486_c": {
+    "problem-name": "C - Skip Lighting",
+    "tags": [
+      "ad-hoc",
+      "minimization",
+      "string"
+    ]
+  },
+  "abc486_d": {
+    "problem-name": "D - Monsters",
+    "tags": [
+      "dynamic-programming",
+      "minimization"
+    ]
+  },
+  "abc486_e": {
+    "problem-name": "E - Increasing Walk",
+    "tags": [
+      "dynamic-programming",
+      "sorting",
+      "graph",
+      "maximization",
+      "multiple-test-cases",
+      "undirected-graph",
+      "weighted-graph"
+    ]
+  },
+  "abc486_f": {
+    "problem-name": "F - Increasing Diversity",
+    "tags": [
+      "binary-search",
+      "greedy",
+      "imos-method",
+      "sorting",
+      "stack",
+      "interval",
+      "maximization",
+      "multiple-test-cases"
+    ]
+  },
+  "abc486_g": {
+    "problem-name": "G - Automaton Testing",
+    "tags": [
+      "breadth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:eulerian-path",
+      "graph-algorithm:min-cost-flow",
+      "queue",
+      "directed-graph",
+      "graph",
+      "minimization",
+      "multiple-test-cases"
+    ]
   }
 }
