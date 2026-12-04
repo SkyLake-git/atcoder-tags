@@ -1,0 +1,3894 @@
+{
+  "ad-hoc": {
+    "name-en": "AdHoc",
+    "name-ja": "発想・アドホック",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "定型アルゴリズムの当てはめよりも、問題固有の観察や発想が本質となる解法です。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "backtracking": {
+    "name-en": "Backtracking",
+    "name-ja": "バックトラック",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "再帰で候補を構成しつつ、条件を満たさない枝を途中で打ち切って探索します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "binary-search": {
+    "name-en": "BinarySearch",
+    "name-ja": "二分探索",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/num_methods/binary_search.html"
+    ],
+    "description": "単調性を利用して、探索範囲を半分に絞りながら境界や値を対数時間で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "bitwise": {
+    "name-en": "Bitwise",
+    "name-ja": "ビット演算",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/algebra/bit-manipulation.html"
+    ],
+    "description": "AND・OR・XOR・シフトなどのビット単位の演算や二進表現の性質を利用します。",
+    "type": "solution",
+    "subtags": [
+      "bitwise:brute-force",
+      "bitwise:fast-mobius-transform",
+      "bitwise:fast-zeta-transform",
+      "bitwise:gray-code",
+      "bitwise:xor-basis",
+      "bitwise:xor-convolution"
+    ],
+    "parent-tag": null
+  },
+  "bitwise:brute-force": {
+    "name-en": "BitwiseBruteForce",
+    "name-ja": "ビット全探索",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/algebra/bit-manipulation.html"
+    ],
+    "description": "要素の選択や部分集合をビット列で表し、全ての組合せを列挙します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "bitwise"
+  },
+  "bitwise:fast-mobius-transform": {
+    "name-en": "FastMobiusTransform",
+    "name-ja": "高速メビウス変換",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/all-submasks.html"
+    ],
+    "description": "部分集合・上位集合の累積和から元の関数値をビットDPの要領で高速に復元します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "bitwise"
+  },
+  "bitwise:fast-zeta-transform": {
+    "name-en": "FastZetaTransform",
+    "name-ja": "高速ゼータ変換",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/all-submasks.html"
+    ],
+    "description": "全ての集合に対する部分集合和・上位集合和を O(N 2^N) で高速に計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "bitwise"
+  },
+  "bitwise:gray-code": {
+    "name-en": "GrayCode",
+    "name-ja": "グレイコード",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/algebra/gray-code.html"
+    ],
+    "description": "隣接する状態のビットがちょうど1箇所だけ異なる巡回順序を利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "bitwise"
+  },
+  "bitwise:xor-basis": {
+    "name-en": "XorBasis",
+    "name-ja": "XOR基底",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/linear_algebra/linear-system-gauss.html"
+    ],
+    "description": "GF(2) 上の掃き出し法でXORの線形独立な基底を求め、最大XOR和などを計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "bitwise"
+  },
+  "bitwise:xor-convolution": {
+    "name-en": "XorConvolution",
+    "name-ja": "XOR畳み込み（FWHT）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/fft.html"
+    ],
+    "description": "高速ウォルシュ・アダマール変換を用いて添字のXORに基づく畳み込みを高速に計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "bitwise"
+  },
+  "breadth-first-search": {
+    "name-en": "BreadthFirstSearch",
+    "name-ja": "幅優先探索（BFS）",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "description": "始点から距離の近い頂点・状態から順に探索し、無重みグラフの最短距離を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "brute-force": {
+    "name-en": "BruteForce",
+    "name-ja": "全探索",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "取り得る候補をすべて列挙し、条件を直接判定して答えを求めます。",
+    "type": "solution",
+    "subtags": [
+      "brute-force:permutation"
+    ],
+    "parent-tag": null
+  },
+  "brute-force:permutation": {
+    "name-en": "PermutationBruteForce",
+    "name-ja": "順列全探索",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/algorithm/next_permutation"
+    ],
+    "description": "長さ N の順列 N! 通りをすべて列挙して最適な並べ方や条件一致を探索します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "brute-force"
+  },
+  "casework": {
+    "name-en": "Casework",
+    "name-ja": "場合分け",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "条件やパリティ・大小関係などに応じて状況を網羅的に分割し、個別に処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "cdq-divide-and-conquer": {
+    "name-en": "CdqDivideAndConquer",
+    "name-ja": "CDQ分割統治",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "多次元の偏序関係やオフラインの動的クエリを時間軸・座標軸で分割統治して処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "combinatorics": {
+    "name-en": "Combinatorics",
+    "name-ja": "組合せ論",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    ],
+    "description": "順列・組合せ・包除原理などの組合せ論的手法で場合の数を求めます。",
+    "type": "solution",
+    "subtags": [
+      "combinatorics:burnside-lemma",
+      "combinatorics:catalan-number",
+      "combinatorics:combination",
+      "combinatorics:inclusion-exclusion",
+      "combinatorics:partition-number",
+      "combinatorics:permutation",
+      "combinatorics:stars-and-bars",
+      "combinatorics:stirling-number"
+    ],
+    "parent-tag": null
+  },
+  "combinatorics:burnside-lemma": {
+    "name-en": "BurnsideLemma",
+    "name-ja": "バーンサイドの補題",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/burnside.html"
+    ],
+    "description": "群作用における各元の不動点数から、対称性を同一視した同値類の個数を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "combinatorics"
+  },
+  "combinatorics:catalan-number": {
+    "name-en": "CatalanNumber",
+    "name-ja": "カタラン数",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/catalan-numbers.html"
+    ],
+    "description": "正しい括弧列や二分木の構造数など、カタラン数に従う数え上げを扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "combinatorics"
+  },
+  "combinatorics:combination": {
+    "name-en": "Combination",
+    "name-ja": "組合せ（二項係数）",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    ],
+    "description": "順序を区別しない選び方の数（二項係数）を用いて数え上げます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "combinatorics"
+  },
+  "combinatorics:inclusion-exclusion": {
+    "name-en": "InclusionExclusion",
+    "name-ja": "包除原理",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/inclusion-exclusion.html"
+    ],
+    "description": "条件の共通部分を足し引きして、重複や余事象を正確に数え上げます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "combinatorics"
+  },
+  "combinatorics:partition-number": {
+    "name-en": "PartitionNumber",
+    "name-ja": "分割数",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/polynomial.html"
+    ],
+    "description": "正の整数を正の整数の和として表す方法の個数（分割数）をDPや母関数で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "combinatorics"
+  },
+  "combinatorics:permutation": {
+    "name-en": "PermutationCounting",
+    "name-ja": "順列の数え上げ",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    ],
+    "description": "順序を区別した並べ方の数や階乗を用いて数え上げます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "combinatorics"
+  },
+  "combinatorics:stars-and-bars": {
+    "name-en": "StarsAndBars",
+    "name-ja": "重複組合せ（仕切り法）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/stars_and_bars.html"
+    ],
+    "description": "区別しないものの分配や非負整数解の個数を、玉と仕切りの対応で数えます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "combinatorics"
+  },
+  "combinatorics:stirling-number": {
+    "name-en": "StirlingNumber",
+    "name-ja": "スターリング数",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    ],
+    "description": "巡回置換の数（第1種）や集合の分割数（第2種）に関するスターリング数・ベル数を扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "combinatorics"
+  },
+  "contribution-technique": {
+    "name-en": "ContributionTechnique",
+    "name-ja": "主客転倒",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "全体の総和を個々の要素・辺・区間が答えへ寄与する回数の和に言い換えて計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "convex-hull-trick": {
+    "name-en": "ConvexHullTrick",
+    "name-ja": "Convex Hull Trick",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/convex_hull_trick.html",
+      "https://atcoder.jp/contests/dp/tasks/dp_z"
+    ],
+    "description": "多数の一次関数の最小値・最大値クエリを凸包（下側/上側包絡線）で高速に処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "coordinate-compression": {
+    "name-en": "CoordinateCompression",
+    "name-ja": "座標圧縮",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "大小関係を保ったまま大きな値や座標を密な連番へ写像し、扱う範囲を縮小します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "depth-first-search": {
+    "name-en": "DepthFirstSearch",
+    "name-ja": "深さ優先探索（DFS）",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/depth-first-search.html"
+    ],
+    "description": "進めるだけ深く進んでから戻る再帰的な走査で、木・グラフ・状態空間を探索します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "difference-constraints": {
+    "name-en": "DifferenceConstraints",
+    "name-ja": "牛ゲー（差分制約系）",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/bellman_ford.html"
+    ],
+    "description": "x_v - x_u <= w 型の連立不等式制約をグラフの最短路問題に帰着して解きます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "divide-and-conquer": {
+    "name-en": "DivideAndConquer",
+    "name-ja": "分割統治",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "問題を小さな部分問題に再帰的に分割して解き、その結果を統合します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "doubling": {
+    "name-en": "Doubling",
+    "name-ja": "ダブリング",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/lca_binary_lifting.html"
+    ],
+    "description": "2の累乗ステップ先の遷移を前計算し、大きな回数の遷移やクエリを対数時間で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "dynamic-programming": {
+    "name-en": "DynamicProgramming",
+    "name-ja": "動的計画法（DP）",
+    "rank-color": "brown",
+    "resources": [
+      "https://atcoder.jp/contests/dp",
+      "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+    ],
+    "description": "部分問題の結果を状態テーブルに再利用し、遷移によって最適値や個数を求めます。",
+    "type": "solution",
+    "subtags": [
+      "dynamic-programming:alien-dp",
+      "dynamic-programming:bit-dp",
+      "dynamic-programming:broken-profile-dp",
+      "dynamic-programming:counting-dp",
+      "dynamic-programming:digit-dp",
+      "dynamic-programming:divide-and-conquer-dp",
+      "dynamic-programming:dp-optimization",
+      "dynamic-programming:ear-dp",
+      "dynamic-programming:edit-distance",
+      "dynamic-programming:expected-value-dp",
+      "dynamic-programming:insertion-dp",
+      "dynamic-programming:interval-dp",
+      "dynamic-programming:knapsack-dp",
+      "dynamic-programming:knuth-optimization",
+      "dynamic-programming:longest-common-subsequence",
+      "dynamic-programming:longest-increasing-subsequence",
+      "dynamic-programming:memoization",
+      "dynamic-programming:monotone-queue-optimization",
+      "dynamic-programming:probability-dp",
+      "dynamic-programming:rerooting-dp",
+      "dynamic-programming:rollback-dp",
+      "dynamic-programming:slope-trick",
+      "dynamic-programming:subset-dp",
+      "dynamic-programming:tree-dp"
+    ],
+    "parent-tag": null
+  },
+  "dynamic-programming:alien-dp": {
+    "name-en": "AlienDp",
+    "name-ja": "Alien DP（WQS二分探索）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+    ],
+    "description": "使用回数に関する凸性を利用し、ペナルティに対する二分探索で状態次元を削減します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:bit-dp": {
+    "name-en": "BitDp",
+    "name-ja": "bitDP",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_o"
+    ],
+    "description": "選択済み要素の集合などをビット列で状態に持つ動的計画法です。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:broken-profile-dp": {
+    "name-en": "BrokenProfileDp",
+    "name-ja": "プロファイルDP",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/profile-dynamics.html"
+    ],
+    "description": "グリッド上の走査境界（プロファイル）の状態をビット列などで保持して遷移するDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:counting-dp": {
+    "name-en": "CountingDp",
+    "name-ja": "数え上げDP",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.jp/contests/dp"
+    ],
+    "description": "条件を満たす構成や手順の総数を状態遷移の和として数え上げるDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:digit-dp": {
+    "name-en": "DigitDp",
+    "name-ja": "桁DP",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_s"
+    ],
+    "description": "整数を上位桁から順に決め、上限との一致状態（tight）を管理しながら数え上げます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:divide-and-conquer-dp": {
+    "name-en": "DivideAndConquerDp",
+    "name-ja": "分割統治最適化DP",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html"
+    ],
+    "description": "最適遷移点の単調性を利用し、分割統治でDPテーブルの遷移計算量を削減します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:dp-optimization": {
+    "name-en": "DpOptimization",
+    "name-ja": "データ構造によるDP高速化",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_q",
+      "https://atcoder.jp/contests/dp/tasks/dp_w"
+    ],
+    "description": "セグメント木や累積和などのデータ構造を用いてDPの遷移を高速化する手法（インラインDP含む）です。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:ear-dp": {
+    "name-en": "EarDp",
+    "name-ja": "耳DP",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.jp/contests/dp"
+    ],
+    "description": "区間の開始前・区間内・終了後などの進行フェーズを状態に持って遷移するDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:edit-distance": {
+    "name-en": "EditDistance",
+    "name-ja": "編集距離",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.jp/contests/dp"
+    ],
+    "description": "文字の挿入・削除・置換の最小回数（レーベンシュタイン距離）をDPで求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:expected-value-dp": {
+    "name-en": "ExpectedValueDp",
+    "name-ja": "期待値DP",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_j"
+    ],
+    "description": "状態から終了までの期待値に関する漸化式を立てて計算するDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:insertion-dp": {
+    "name-en": "InsertionDp",
+    "name-ja": "挿入DP",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_t"
+    ],
+    "description": "要素を値の昇順などに1つずつ挿入し、既存要素との相対位置や連結成分数を管理するDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:interval-dp": {
+    "name-en": "IntervalDp",
+    "name-ja": "区間DP",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_n"
+    ],
+    "description": "区間の左端・右端を状態とし、小さい区間から大きい区間へ統合して解くDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:knapsack-dp": {
+    "name-en": "KnapsackDp",
+    "name-ja": "ナップサックDP",
+    "rank-color": "brown",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_d",
+      "https://cp-algorithms.com/dynamic_programming/knapsack.html"
+    ],
+    "description": "容量や重さなどの資源制約を状態に持ち、品物の選択を最適化するDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:knuth-optimization": {
+    "name-en": "KnuthOptimization",
+    "name-ja": "Knuth最適化",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/knuth-optimization.html"
+    ],
+    "description": "区間DPにおいてコストがQuadrangle Inequalityを満たすとき、最適分割点の単調性で高速化します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:longest-common-subsequence": {
+    "name-en": "LongestCommonSubsequence",
+    "name-ja": "最長共通部分列（LCS）",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_f"
+    ],
+    "description": "二つの列に共通する部分列の最大長やその復元をDPで求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:longest-increasing-subsequence": {
+    "name-en": "LongestIncreasingSubsequence",
+    "name-ja": "最長増加部分列（LIS）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html"
+    ],
+    "description": "数列から順序を保った最長の増加部分列を二分探索やセグメント木で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:memoization": {
+    "name-en": "Memoization",
+    "name-ja": "メモ化再帰",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+    ],
+    "description": "再帰関数の計算結果を保存して重複計算を省くトップダウン型のDP実装です。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:monotone-queue-optimization": {
+    "name-en": "MonotoneQueueOptimization",
+    "name-ja": "単調キュー最適化DP",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/stack_queue_modification.html"
+    ],
+    "description": "スライドする遷移区間の最小値・最大値を単調キューで管理し、DP遷移を線形化します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:probability-dp": {
+    "name-en": "ProbabilityDp",
+    "name-ja": "確率DP",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_i"
+    ],
+    "description": "各状態に到達する確率を状態遷移の重み付き和で計算するDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:rerooting-dp": {
+    "name-en": "RerootingDp",
+    "name-ja": "全方位木DP",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_v"
+    ],
+    "description": "木DPの部分木情報を再利用し、全頂点をそれぞれ根としたときの答えを線形時間で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:rollback-dp": {
+    "name-en": "RollbackDp",
+    "name-ja": "戻すDP",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/knapsack.html"
+    ],
+    "description": "加算型のDP遷移の逆演算を行い、特定の1要素を除いた状態のDPテーブルを高速に復元します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:slope-trick": {
+    "name-en": "SlopeTrick",
+    "name-ja": "Slope Trick",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+    ],
+    "description": "区分線形凸関数の傾きの変化点を優先度付きキューで管理し、DP遷移を高速化します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:subset-dp": {
+    "name-en": "SubsetDp",
+    "name-ja": "部分集合DP",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/algebra/all-submasks.html",
+      "https://atcoder.jp/contests/dp/tasks/dp_u"
+    ],
+    "description": "各ビットマスクの部分集合を O(3^N) で列挙し、集合の分割などを扱うDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "dynamic-programming:tree-dp": {
+    "name-en": "TreeDp",
+    "name-ja": "木DP",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_p"
+    ],
+    "description": "木の親子関係に沿って部分木ごとの結果をマージしながらボトムアップに計算するDPです。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "dynamic-programming"
+  },
+  "expression-parsing": {
+    "name-en": "ExpressionParsing",
+    "name-ja": "構文解析",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/string/expression_parsing.html"
+    ],
+    "description": "括弧や演算子の優先順位を含む数式・構文木を再帰下降やスタックで解析・評価します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "fast-exponentiation": {
+    "name-en": "FastExponentiation",
+    "name-ja": "繰り返し二乗法",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/algebra/binary-exp.html"
+    ],
+    "description": "指数を二進分解して二乗を繰り返し、べき乗を対数回の乗算で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "game-theory": {
+    "name-en": "GameTheory",
+    "name-ja": "ゲーム理論",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/game_theory/games_on_graphs.html",
+      "https://atcoder.jp/contests/dp/tasks/dp_k"
+    ],
+    "description": "二人完全情報ゲームの必勝状態や最適戦略を後退解析・対称性などで解析します。",
+    "type": "solution",
+    "subtags": [
+      "game-theory:grundy-number",
+      "game-theory:minimax",
+      "game-theory:nim",
+      "game-theory:retrograde-analysis"
+    ],
+    "parent-tag": null
+  },
+  "game-theory:grundy-number": {
+    "name-en": "GrundyNumber",
+    "name-ja": "Grundy数",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/game_theory/sprague-grundy-nim.html"
+    ],
+    "description": "不偏ゲームの局面をSprague-Grundyの定理でGrundy数に帰着し、XOR和で勝敗を判定します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "game-theory"
+  },
+  "game-theory:minimax": {
+    "name-en": "Minimax",
+    "name-ja": "ミニマックス法",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/game_theory/games_on_graphs.html"
+    ],
+    "description": "二人ゼロ和ゲームで先手が最大化・後手が最小化する最善手の評価値を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "game-theory"
+  },
+  "game-theory:nim": {
+    "name-en": "Nim",
+    "name-ja": "Nim",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/game_theory/sprague-grundy-nim.html"
+    ],
+    "description": "複数の石の山から交互に石を取る不偏ゲームで、山サイズのXOR和（Nim和）で必勝判定を行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "game-theory"
+  },
+  "game-theory:retrograde-analysis": {
+    "name-en": "RetrogradeAnalysis",
+    "name-ja": "後退解析",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/game_theory/games_on_graphs.html"
+    ],
+    "description": "終了状態（負け・勝ち確定状態）から逆辺を辿って、各局面の勝敗や引き分けを確定します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "game-theory"
+  },
+  "geometry": {
+    "name-en": "Geometry",
+    "name-ja": "幾何",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/geometry/basic-geometry.html"
+    ],
+    "description": "平面・空間上の点・直線・図形の位置関係や距離・面積をベクトルや座標で計算します。",
+    "type": "solution",
+    "subtags": [
+      "geometry:area",
+      "geometry:arg-sort",
+      "geometry:circle-intersection",
+      "geometry:circle-tangent",
+      "geometry:closest-pair",
+      "geometry:convex-hull",
+      "geometry:convexity",
+      "geometry:delaunay-triangulation",
+      "geometry:distance",
+      "geometry:line-intersection",
+      "geometry:manhattan-distance",
+      "geometry:minimum-enclosing-circle",
+      "geometry:minkowski-sum",
+      "geometry:picks-theorem",
+      "geometry:point-in-convex-polygon",
+      "geometry:point-in-polygon",
+      "geometry:polygon-intersection",
+      "geometry:rotating-calipers",
+      "geometry:sweep-line",
+      "geometry:three-dimensional-geometry",
+      "geometry:voronoi-diagram"
+    ],
+    "parent-tag": null
+  },
+  "geometry:area": {
+    "name-en": "Area",
+    "name-ja": "面積計算",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/geometry/area-of-simple-polygon.html"
+    ],
+    "description": "外積などを用いて三角形や多角形の符号付き面積を計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:arg-sort": {
+    "name-en": "ArgSort",
+    "name-ja": "偏角ソート",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/geometry/basic-geometry.html"
+    ],
+    "description": "基準点周りの方向（偏角）の順序で点やベクトルを整列して処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:circle-intersection": {
+    "name-en": "CircleIntersection",
+    "name-ja": "円の交差判定・交点",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/circle-circle-intersection.html",
+      "https://cp-algorithms.com/geometry/circle-line-intersection.html"
+    ],
+    "description": "円と直線、または円同士の位置関係・交点・共通部分の面積を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:circle-tangent": {
+    "name-en": "CircleTangent",
+    "name-ja": "円の接線",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/geometry/tangents-to-two-circles.html"
+    ],
+    "description": "点から円への接線や二円の共通接線・接点を計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:closest-pair": {
+    "name-en": "ClosestPair",
+    "name-ja": "最近点対",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/nearest_points.html"
+    ],
+    "description": "点集合の中からユークリッド距離が最小となる二点を分割統治や平面走査で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:convex-hull": {
+    "name-en": "ConvexHull",
+    "name-ja": "凸包",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/convex-hull.html"
+    ],
+    "description": "平面上の点集合をすべて包含する最小の凸多角形を Andrew のアルゴリズム等で構成します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:convexity": {
+    "name-en": "Convexity",
+    "name-ja": "凸性",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/basic-geometry.html"
+    ],
+    "description": "凸集合・凸多角形・凸関数の幾何的性質を利用して探索や最適化を行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:delaunay-triangulation": {
+    "name-en": "DelaunayTriangulation",
+    "name-ja": "ドロネー三角形分割",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/geometry/delaunay.html"
+    ],
+    "description": "外接円内に他の点を含まないように点集合を三角形分割します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:distance": {
+    "name-en": "Distance",
+    "name-ja": "距離計算",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/geometry/basic-geometry.html"
+    ],
+    "description": "点・直線・線分・図形同士の最短距離を計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:line-intersection": {
+    "name-en": "LineIntersection",
+    "name-ja": "直線・線分の交差判定",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/geometry/check-segments-intersection.html",
+      "https://cp-algorithms.com/geometry/lines-intersection.html"
+    ],
+    "description": "直線や線分同士の交差判定および交点座標を外積などで求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:manhattan-distance": {
+    "name-en": "ManhattanDistance",
+    "name-ja": "マンハッタン距離（45度回転）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/geometry/manhattan-distance.html"
+    ],
+    "description": "L1距離を45度回転（チェビシェフ距離変換）して各座標を独立に扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:minimum-enclosing-circle": {
+    "name-en": "MinimumEnclosingCircle",
+    "name-ja": "最小包含円",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/geometry/enclosing-circle.html"
+    ],
+    "description": "与えられた全ての点を含む最小半径の円を Welzl のアルゴリズム等で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:minkowski-sum": {
+    "name-en": "MinkowskiSum",
+    "name-ja": "ミンコフスキー和",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/geometry/minkowski.html"
+    ],
+    "description": "二つの凸多角形の点同士のベクトル和がなす図形（ミンコフスキー和）を構成します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:picks-theorem": {
+    "name-en": "PicksTheorem",
+    "name-ja": "ピックの定理・格子点",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/picks-theorem.html",
+      "https://cp-algorithms.com/geometry/lattice-points.html"
+    ],
+    "description": "格子多角形の面積・辺上の格子点数・内部の格子点数の関係（ピックの定理）を利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:point-in-convex-polygon": {
+    "name-en": "PointInConvexPolygon",
+    "name-ja": "凸多角形の点包含判定",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/point-in-convex-polygon.html"
+    ],
+    "description": "点が凸多角形の内部・辺上・外部にあるかを二分探索で対数時間に判定します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:point-in-polygon": {
+    "name-en": "PointInPolygon",
+    "name-ja": "多角形の点包含判定",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/point-location.html"
+    ],
+    "description": "点が一般の多角形の内部・境界・外部にあるかを交差数判定や回転数法で判定します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:polygon-intersection": {
+    "name-en": "PolygonIntersection",
+    "name-ja": "多角形の交差・半平面交差",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/geometry/halfplane-intersection.html"
+    ],
+    "description": "多角形同士の共通部分や複数の半平面の交差領域を構成します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:rotating-calipers": {
+    "name-en": "RotatingCalipers",
+    "name-ja": "回転キャリパー法",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/convex-hull.html"
+    ],
+    "description": "凸多角形の対蹠点対を尺取り法のように走査し、最遠点対（直径）や最小幅を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:sweep-line": {
+    "name-en": "SweepLine",
+    "name-ja": "平面走査（スイープライン）",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/intersecting_segments.html"
+    ],
+    "description": "走査線を一方向に動かしながら、端点のイベントをデータ構造で順番に処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:three-dimensional-geometry": {
+    "name-en": "ThreeDimensionalGeometry",
+    "name-ja": "3次元幾何",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/geometry/basic-geometry.html"
+    ],
+    "description": "三次元空間の点・直線・平面・球・多面体の位置関係や距離・体積を扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "geometry:voronoi-diagram": {
+    "name-en": "VoronoiDiagram",
+    "name-ja": "ボロノイ図",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/geometry/delaunay.html"
+    ],
+    "description": "平面を各母点に最も近い領域へ分割したボロノイ図（ドロネー図の双対）を扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "geometry"
+  },
+  "graph-algorithm": {
+    "name-en": "GraphAlgorithm",
+    "name-ja": "グラフアルゴリズム",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "description": "グラフ上の最短路・連結性・フロー・木構造などに関するアルゴリズム全般です。",
+    "type": "solution",
+    "subtags": [
+      "graph-algorithm:articulation-points",
+      "graph-algorithm:auxiliary-tree",
+      "graph-algorithm:bellman-ford",
+      "graph-algorithm:biconnected-components",
+      "graph-algorithm:bidirectional-bfs",
+      "graph-algorithm:blossom-algorithm",
+      "graph-algorithm:bridges",
+      "graph-algorithm:centroid-decomposition",
+      "graph-algorithm:dijkstra",
+      "graph-algorithm:dinic",
+      "graph-algorithm:dynamic-connectivity",
+      "graph-algorithm:euler-tour",
+      "graph-algorithm:eulerian-path",
+      "graph-algorithm:floyd-warshall",
+      "graph-algorithm:gomory-hu-tree",
+      "graph-algorithm:hamiltonian-path",
+      "graph-algorithm:heavy-light-decomposition",
+      "graph-algorithm:hungarian-algorithm",
+      "graph-algorithm:johnson",
+      "graph-algorithm:kruskal",
+      "graph-algorithm:lowest-common-ancestor",
+      "graph-algorithm:matching",
+      "graph-algorithm:maximum-flow",
+      "graph-algorithm:min-cost-flow",
+      "graph-algorithm:min-cut",
+      "graph-algorithm:minimum-spanning-tree",
+      "graph-algorithm:multi-source-bfs",
+      "graph-algorithm:prim",
+      "graph-algorithm:shortest-path",
+      "graph-algorithm:strongly-connected-components",
+      "graph-algorithm:topological-sort",
+      "graph-algorithm:tree-centroid",
+      "graph-algorithm:tree-diameter",
+      "graph-algorithm:tree-isomorphism",
+      "graph-algorithm:two-sat",
+      "graph-algorithm:vertex-cover",
+      "graph-algorithm:zero-one-bfs"
+    ],
+    "parent-tag": null
+  },
+  "graph-algorithm:articulation-points": {
+    "name-en": "ArticulationPoints",
+    "name-ja": "関節点",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/graph/cutpoints.html"
+    ],
+    "description": "LowLink を用いて、除去すると連結成分数が増える頂点（関節点）を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:auxiliary-tree": {
+    "name-en": "AuxiliaryTree",
+    "name-ja": "圧縮木（Auxiliary Tree）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/graph/lca.html"
+    ],
+    "description": "指定頂点集合とそれらのLCAのみを抽出した小さな仮想木を構築してクエリを処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:bellman-ford": {
+    "name-en": "BellmanFord",
+    "name-ja": "ベルマン・フォード法",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/graph/bellman_ford.html"
+    ],
+    "description": "負の重みの辺を含むグラフで単一始点最短路を求め、負閉路も検出します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:biconnected-components": {
+    "name-en": "BiconnectedComponents",
+    "name-ja": "二重連結成分分解",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/cutpoints.html",
+      "https://cp-algorithms.com/graph/bridge-searching.html"
+    ],
+    "description": "LowLink により無向グラフを二重頂点連結成分（Block-Cut Tree）や二重辺連結成分へ分解します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:bidirectional-bfs": {
+    "name-en": "BidirectionalBfs",
+    "name-ja": "双方向BFS",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "description": "始点と終点の両側から同時に幅優先探索を行い、探索状態数を大幅に削減します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:blossom-algorithm": {
+    "name-en": "BlossomAlgorithm",
+    "name-ja": "Blossom法",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "奇閉路（花）を縮約することで、一般無向グラフの最大マッチングを求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:bridges": {
+    "name-en": "Bridges",
+    "name-ja": "橋",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/graph/bridge-searching.html"
+    ],
+    "description": "LowLink を用いて、除去するとグラフが分断される辺（橋）を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:centroid-decomposition": {
+    "name-en": "CentroidDecomposition",
+    "name-ja": "重心分解",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/centroid_decomposition.html"
+    ],
+    "description": "木を重心で再帰的に分割し、深さ O(log N) の分割構造でパス数え上げ等を処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:dijkstra": {
+    "name-en": "Dijkstra",
+    "name-ja": "ダイクストラ法",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/dijkstra_sparse.html"
+    ],
+    "description": "非負重みのグラフにおいて優先度付きキュー等を用いて単一始点最短距離を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:dinic": {
+    "name-en": "Dinic",
+    "name-ja": "Dinic法",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/dinic.html",
+      "https://atcoder.github.io/ac-library/production/document_en/maxflow.html"
+    ],
+    "description": "残余グラフのレベルグラフとブロッキングフローを用いて最大フローを高速に求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:dynamic-connectivity": {
+    "name-en": "DynamicConnectivity",
+    "name-ja": "動的連結性",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/deleting_in_log_n.html"
+    ],
+    "description": "辺の追加・削除を伴う連結性クエリをセグメント木分割統治＋Rollback UF等で処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:euler-tour": {
+    "name-en": "EulerTour",
+    "name-ja": "オイラーツアー",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/graph/lca.html"
+    ],
+    "description": "木のDFS入出時刻を配列に並べ、部分木やパスを配列の連続区間へ変換します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:eulerian-path": {
+    "name-en": "EulerianPath",
+    "name-ja": "オイラー路",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/graph/euler_path.html"
+    ],
+    "description": "すべての辺をちょうど一度ずつ通る路（オイラー路・オイラー閉路）の存在判定と構成を行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:floyd-warshall": {
+    "name-en": "FloydWarshall",
+    "name-ja": "ワーシャル・フロイド法",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    ],
+    "description": "経由頂点を順に許す三重ループのDPで、全頂点対間の最短距離を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:gomory-hu-tree": {
+    "name-en": "GomoryHuTree",
+    "name-ja": "Gomory-Hu Tree",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/graph/stoer_wagner_mincut.html"
+    ],
+    "description": "無向重み付きグラフの全頂点対の最小カット値を重み付き木として表現します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:hamiltonian-path": {
+    "name-en": "HamiltonianPath",
+    "name-ja": "ハミルトン路",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "すべての頂点をちょうど一度ずつ訪れる経路（巡回セールスマン問題含む）を扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:heavy-light-decomposition": {
+    "name-en": "HeavyLightDecomposition",
+    "name-ja": "HL分解（重軽分解）",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/hld.html"
+    ],
+    "description": "木を重い辺からなるパスへ分解し、パス上のクエリを O(log N) 個の区間クエリに帰着します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:hungarian-algorithm": {
+    "name-en": "HungarianAlgorithm",
+    "name-ja": "ハンガリアン法",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/graph/hungarian-algorithm.html"
+    ],
+    "description": "重み付き二部グラフの最小/最大重み完全マッチング（割当問題）を多項式時間で解きます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:johnson": {
+    "name-en": "Johnson",
+    "name-ja": "Johnson法",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/graph/bellman_ford.html"
+    ],
+    "description": "ポテンシャルで辺重みを非負化してダイクストラ法を適用し、負辺付き疎グラフの全点対最短路を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:kruskal": {
+    "name-en": "Kruskal",
+    "name-ja": "クラスカル法",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/mst_kruskal_with_dsu.html"
+    ],
+    "description": "辺を重みの昇順に見て、Union-Findで閉路を作らない辺を採用し最小全域木を構築します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:lowest-common-ancestor": {
+    "name-en": "LowestCommonAncestor",
+    "name-ja": "最小共通祖先（LCA）",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/graph/lca_binary_lifting.html"
+    ],
+    "description": "根付き木上の二頂点の共通祖先のうち最も深い頂点をダブリングやオイラーツアーで求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:matching": {
+    "name-en": "Matching",
+    "name-ja": "マッチング",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/kuhn_maximum_bipartite_matching.html"
+    ],
+    "description": "互いに端点を共有しない辺集合の最大サイズや最大重みを求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:maximum-flow": {
+    "name-en": "MaximumFlow",
+    "name-ja": "最大フロー",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/maxflow.html",
+      "https://cp-algorithms.com/graph/dinic.html"
+    ],
+    "description": "容量付きネットワーク上で始点から終点へ流せる流量の最大値を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:min-cost-flow": {
+    "name-en": "MinCostFlow",
+    "name-ja": "最小費用流",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/mincostflow.html",
+      "https://cp-algorithms.com/graph/min_cost_flow.html"
+    ],
+    "description": "容量と単位費用が付いたネットワーク上で、指定流量を流すときの最小費用を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:min-cut": {
+    "name-en": "MinCut",
+    "name-ja": "最小カット（燃やす埋める）",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/maxflow.html",
+      "https://cp-algorithms.com/graph/dinic.html"
+    ],
+    "description": "最大フロー最小カット定理により、頂点集合の二分割コスト（燃やす埋める問題等）を最小化します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:minimum-spanning-tree": {
+    "name-en": "MinimumSpanningTree",
+    "name-ja": "最小全域木（MST）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/mst_kruskal.html"
+    ],
+    "description": "すべての頂点を連結する全域木のうち、辺の重みの総和が最小となる木を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:multi-source-bfs": {
+    "name-en": "MultiSourceBfs",
+    "name-ja": "多始点BFS",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "description": "複数の始点を同時にキューへ入れて探索し、最寄りの始点からの最短距離を一括で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:prim": {
+    "name-en": "Prim",
+    "name-ja": "プリム法",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/mst_prim.html"
+    ],
+    "description": "任意の始点から始めて、現在の木と未訪問頂点を結ぶ最小重みの辺を順次追加し最小全域木を構築します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:shortest-path": {
+    "name-en": "ShortestPath",
+    "name-ja": "最短経路",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/dijkstra.html"
+    ],
+    "description": "グラフ上で始点から終点までの辺重み和が最小となる経路・距離を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:strongly-connected-components": {
+    "name-en": "StronglyConnectedComponents",
+    "name-ja": "強連結成分分解（SCC）",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/scc.html",
+      "https://cp-algorithms.com/graph/strongly-connected-components.html"
+    ],
+    "description": "有向グラフを相互到達可能な極大成分（強連結成分）へ分解し、DAGへ縮約します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:topological-sort": {
+    "name-en": "TopologicalSort",
+    "name-ja": "トポロジカルソート",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/topological-sort.html"
+    ],
+    "description": "DAGのすべての有向辺が前から後ろへ向くように頂点を一列に並べ替えます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:tree-centroid": {
+    "name-en": "TreeCentroid",
+    "name-ja": "木の重心",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/centroid_decomposition.html"
+    ],
+    "description": "削除したときの最大部分木サイズが頂点数の半分以下になる頂点（木の重心）を利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:tree-diameter": {
+    "name-en": "TreeDiameter",
+    "name-ja": "木の直径",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/depth-first-search.html"
+    ],
+    "description": "木上の二頂点間距離の最大値（直径）と端点を2回のDFS/BFSや木DPで求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:tree-isomorphism": {
+    "name-en": "TreeIsomorphism",
+    "name-ja": "木の同型判定",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "根付き木・無根木の構造が同型かどうかを部分木ハッシュ等で判定します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:two-sat": {
+    "name-en": "TwoSat",
+    "name-ja": "2-SAT",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/twosat.html"
+    ],
+    "description": "2リテラル節の連言標準形（2-CNF）の充足可能性を、含意グラフのSCC分解で解きます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:vertex-cover": {
+    "name-en": "VertexCover",
+    "name-ja": "頂点カバー",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/kuhn_maximum_bipartite_matching.html"
+    ],
+    "description": "すべての辺が少なくとも一端点を含むような頂点集合の最小化（二部グラフでは最大マッチングと双対）を扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "graph-algorithm:zero-one-bfs": {
+    "name-en": "ZeroOneBfs",
+    "name-ja": "0-1 BFS",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/01_bfs.html"
+    ],
+    "description": "辺の重みが0または1のグラフで、両端キューを用いて線形時間で最短距離を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "graph-algorithm"
+  },
+  "greedy": {
+    "name-en": "Greedy",
+    "name-ja": "貪欲法",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/schedules/schedule_one_machine.html"
+    ],
+    "description": "各段階で局所的に最適な選択を行い、交換論法などで大域的最適解を構成します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "imos-method": {
+    "name-en": "ImosMethod",
+    "name-ja": "いもす法（差分配列）",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "区間加算などを端点への差分記録で表し、最後に累積和を取って全体の値を復元します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "implementation": {
+    "name-en": "Implementation",
+    "name-ja": "基本実装",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "問題文の条件や仕様をそのまま正確にコードへ落とし込む実装主体の解法です。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "interval-scheduling": {
+    "name-en": "IntervalScheduling",
+    "name-ja": "区間スケジューリング",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/schedules/schedule-with-completion-duration.html"
+    ],
+    "description": "終端時刻の昇順ソートによる貪欲法などで、互いに重ならない区間の選択を最適化します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "invariant": {
+    "name-en": "Invariant",
+    "name-ja": "不変量・単調量",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "操作を行っても変化しない量（不変量）や一方向にのみ変化する量（単調量）に着目して解析します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "inversion-count": {
+    "name-en": "InversionCount",
+    "name-ja": "転倒数",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/fenwick.html"
+    ],
+    "description": "数列の順序が逆転している組の個数（隣接スワップ最小回数）をFenwick木やマージソートで求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "linear-algebra": {
+    "name-en": "LinearAlgebra",
+    "name-ja": "線形代数",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/linear_algebra/linear-system-gauss.html"
+    ],
+    "description": "行列・ベクトル空間・線形写像の性質を利用して問題を解きます。",
+    "type": "solution",
+    "subtags": [
+      "linear-algebra:determinant",
+      "linear-algebra:gaussian-elimination",
+      "linear-algebra:matrix-tree-theorem"
+    ],
+    "parent-tag": null
+  },
+  "linear-algebra:determinant": {
+    "name-en": "Determinant",
+    "name-ja": "行列式",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/linear_algebra/determinant-gauss.html"
+    ],
+    "description": "行列式を掃き出し法で計算し、全域木数え上げ（行列木定理）やパス数え上げ（LGV公式）に応用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "linear-algebra"
+  },
+  "linear-algebra:gaussian-elimination": {
+    "name-en": "GaussianElimination",
+    "name-ja": "ガウス消去法（掃き出し法）",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/linear_algebra/linear-system-gauss.html"
+    ],
+    "description": "基本変形により連立一次方程式の解、行列の階数（ランク）、逆行列を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "linear-algebra"
+  },
+  "linear-algebra:matrix-tree-theorem": {
+    "name-en": "MatrixTreeTheorem",
+    "name-ja": "行列木定理",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/graph/kirchhoff-theorem.html"
+    ],
+    "description": "ラプラシアン行列の余因子（行列式）から、グラフの全域木や有向全域木の個数を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "linear-algebra"
+  },
+  "linear-programming": {
+    "name-en": "LinearProgramming",
+    "name-ja": "線形計画法",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "線形不等式制約のもとで線形目的関数を最適化し、双対定理によるフロー帰着等も行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "math": {
+    "name-en": "Math",
+    "name-ja": "数学・式変形",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "算術計算、式変形、不等式評価、閉じた公式の導出など一般的な数学的考察で解きます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "matrix-exponentiation": {
+    "name-en": "MatrixExponentiation",
+    "name-ja": "行列累乗",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/algebra/binary-exp.html",
+      "https://atcoder.jp/contests/dp/tasks/dp_r"
+    ],
+    "description": "線形漸化式やグラフの固定長経路数を正方行列の累乗で表し、繰り返し二乗法で高速計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "matroid": {
+    "name-en": "Matroid",
+    "name-ja": "マトロイド",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "線形独立性を抽象化した集合系（マトロイド）の構造を利用し、貪欲法の正当性等を導きます。",
+    "type": "solution",
+    "subtags": [
+      "matroid:intersection"
+    ],
+    "parent-tag": null
+  },
+  "matroid:intersection": {
+    "name-en": "MatroidIntersection",
+    "name-ja": "マトロイド交差",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "二つのマトロイドに共通する最大（または最大重み）独立集合を増強路探索で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "matroid"
+  },
+  "meet-in-the-middle": {
+    "name-en": "MeetInTheMiddle",
+    "name-ja": "半分全列挙",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "探索対象を前半・後半に二分してそれぞれ全列挙し、ソートやハッシュで結果を突き合わせます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "mo-algorithm": {
+    "name-en": "MoAlgorithm",
+    "name-ja": "Mo's algorithm",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/sqrt_decomposition.html"
+    ],
+    "description": "オフラインの静的区間クエリをブロック順に並べ替え、区間端点の伸縮回数を抑えて処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "modular-arithmetic": {
+    "name-en": "ModularArithmetic",
+    "name-ja": "剰余算術",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/modint.html",
+      "https://cp-algorithms.com/algebra/module-inverse.html"
+    ],
+    "description": "一定の法（mod）の下での加減乗除や合同式の性質を扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "monte-carlo": {
+    "name-en": "MonteCarlo",
+    "name-ja": "モンテカルロ法",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "乱数によるサンプリングや試行を繰り返し、高い確率で正しい判定や推定を行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "newton-method": {
+    "name-en": "NewtonMethod",
+    "name-ja": "ニュートン法",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/num_methods/roots_newton.html"
+    ],
+    "description": "接線を用いた反復更新により、非線形方程式の解や形式的冪級数の逆元・平方根を高速に収束させます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "number-theory": {
+    "name-en": "NumberTheory",
+    "name-ja": "整数論",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html"
+    ],
+    "description": "素数・約数・合同式・乗法的関数など整数の数論的性質を利用します。",
+    "type": "solution",
+    "subtags": [
+      "number-theory:chinese-remainder-theorem",
+      "number-theory:diophantine-equation",
+      "number-theory:discrete-logarithm",
+      "number-theory:divisor",
+      "number-theory:euler-totient",
+      "number-theory:extended-gcd",
+      "number-theory:fermat-little-theorem",
+      "number-theory:floor-sum",
+      "number-theory:gcd",
+      "number-theory:lcm",
+      "number-theory:lucas-theorem",
+      "number-theory:miller-rabin",
+      "number-theory:mobius-transform",
+      "number-theory:modular-inverse",
+      "number-theory:pollard-rho",
+      "number-theory:prime",
+      "number-theory:primitive-root",
+      "number-theory:sieve",
+      "number-theory:stern-brocot-tree"
+    ],
+    "parent-tag": null
+  },
+  "number-theory:chinese-remainder-theorem": {
+    "name-en": "ChineseRemainderTheorem",
+    "name-ja": "中国剰余定理（CRT）",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/chinese-remainder-theorem.html",
+      "https://atcoder.github.io/ac-library/production/document_en/math.html"
+    ],
+    "description": "複数の連立合同式（剰余条件）を同時に満たす整数を復元します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:diophantine-equation": {
+    "name-en": "DiophantineEquation",
+    "name-ja": "不定方程式",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/linear-diophantine-equation.html"
+    ],
+    "description": "整数係数の方程式（一次不定方程式など）の整数解の存在判定や一般解を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:discrete-logarithm": {
+    "name-en": "DiscreteLogarithm",
+    "name-ja": "離散対数（BSGS）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/discrete-log.html"
+    ],
+    "description": "a^x ≡ b (mod m) を満たす最小の非負整数 x を Baby-step Giant-step 法などで求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:divisor": {
+    "name-en": "Divisor",
+    "name-ja": "約数",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/algebra/divisors.html"
+    ],
+    "description": "約数の全列挙・個数・総和や倍数の性質を利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:euler-totient": {
+    "name-en": "EulerTotient",
+    "name-ja": "オイラーのトーシェント関数",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/phi-function.html"
+    ],
+    "description": "1以上N以下でNと互いに素な整数の個数 φ(N) やオイラーの定理を利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:extended-gcd": {
+    "name-en": "ExtendedGcd",
+    "name-ja": "拡張ユークリッドの互除法",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/algebra/extended-euclid-algorithm.html"
+    ],
+    "description": "ax + by = gcd(a, b) を満たす整数解 (x, y) を求め、一般の法での逆元計算などに利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:fermat-little-theorem": {
+    "name-en": "FermatLittleTheorem",
+    "name-ja": "フェルマーの小定理",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/algebra/module-inverse.html"
+    ],
+    "description": "素数 p と互いに素な整数 a に対する a^(p-1) ≡ 1 (mod p) を利用して、逆元計算や指数の縮約を行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:floor-sum": {
+    "name-en": "FloorSum",
+    "name-ja": "Floor Sum",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/math.html"
+    ],
+    "description": "床関数の線形和 Σ floor((a*i + b) / m) をユークリッドの互除法に似た再帰変換で対数時間に求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:gcd": {
+    "name-en": "Gcd",
+    "name-ja": "最大公約数（GCD）",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/algebra/euclid-algorithm.html"
+    ],
+    "description": "ユークリッドの互除法や最大公約数の性質を利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:lcm": {
+    "name-en": "Lcm",
+    "name-ja": "最小公倍数（LCM）",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/algebra/euclid-algorithm.html"
+    ],
+    "description": "周期の同期や最大公約数との関係を使って最小公倍数を扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:lucas-theorem": {
+    "name-en": "LucasTheorem",
+    "name-ja": "リュカの定理",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    ],
+    "description": "小さな素数 p を法とする二項係数 nCr mod p を p 進展開の各桁の積に分解して計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:miller-rabin": {
+    "name-en": "MillerRabin",
+    "name-ja": "ミラー・ラビン素数判定法",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/primality_tests.html"
+    ],
+    "description": "64ビット整数など非常に大きな整数が素数かどうかを高速に確率的・確定的に判定します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:mobius-transform": {
+    "name-en": "MobiusTransform",
+    "name-ja": "メビウス変換・反転公式",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/divisors.html"
+    ],
+    "description": "メビウス関数を用いて、約数・倍数関係や gcd に関する数え上げの変換を行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:modular-inverse": {
+    "name-en": "ModularInverse",
+    "name-ja": "モジュラ逆元",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/algebra/module-inverse.html",
+      "https://atcoder.github.io/ac-library/production/document_en/modint.html"
+    ],
+    "description": "法 m の下で掛けて 1 になる元（逆元）を求め、剰余環上での割り算を乗算に変換します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:pollard-rho": {
+    "name-en": "PollardRho",
+    "name-ja": "ポラード・ロー法",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/factorization.html"
+    ],
+    "description": "大きな合成数を期待時間 O(N^(1/4)) 程度で高速に素因数分解します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:prime": {
+    "name-en": "Prime",
+    "name-ja": "素数・素因数分解",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/algebra/factorization.html"
+    ],
+    "description": "試し割りによる素数判定や素因数分解、素因数の指数に関する性質を利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:primitive-root": {
+    "name-en": "PrimitiveRoot",
+    "name-ja": "原始根",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/primitive-root.html"
+    ],
+    "description": "乗法群 (Z/mZ)* において最大の位数 φ(m) を持ち群全体を生成する元（素数 p なら位数 p-1）を利用します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:sieve": {
+    "name-en": "Sieve",
+    "name-ja": "エラトステネスの篩",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html"
+    ],
+    "description": "エラトステネスの篩や線形篩で、範囲内の素数判定表や最小素因数（SPF）を前計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "number-theory:stern-brocot-tree": {
+    "name-en": "SternBrocotTree",
+    "name-ja": "Stern-Brocot木・連分数",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/others/stern_brocot_tree_farey_sequences.html",
+      "https://cp-algorithms.com/algebra/continued-fractions.html"
+    ],
+    "description": "既約分数を二分木構造（Stern-Brocot木）や連分数展開で探索し、有理数近似や最小分母を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "number-theory"
+  },
+  "parallel-binary-search": {
+    "name-en": "ParallelBinarySearch",
+    "name-ja": "並列二分探索",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/num_methods/binary_search.html"
+    ],
+    "description": "複数の判定問題に対する二分探索をまとめて同時に進行させ、状態構築コストを共有します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "parametric-search": {
+    "name-en": "ParametricSearch",
+    "name-ja": "答えで二分探索（パラメトリックサーチ）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/num_methods/binary_search.html"
+    ],
+    "description": "最適化問題を「答えを X 以下（以上）にできるか」という判定問題に帰着し二分探索で解きます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "parity": {
+    "name-en": "Parity",
+    "name-ja": "偶奇性（パリティ）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "数の偶奇や市松模様（二部彩色）などのパリティ不変性に着目して必要十分条件を導きます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "pigeonhole-principle": {
+    "name-en": "PigeonholePrinciple",
+    "name-ja": "鳩の巣原理",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "箱の数より多くの要素を割り当てると必ず重複が生じる原理を利用し、存在証明や探索範囲の限定を行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "polynomial-algorithm": {
+    "name-en": "PolynomialAlgorithm",
+    "name-ja": "多項式アルゴリズム",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/polynomial.html"
+    ],
+    "description": "多項式や形式的冪級数の高速演算を用いたアルゴリズム全般です。",
+    "type": "solution",
+    "subtags": [
+      "polynomial-algorithm:berlekamp-massey",
+      "polynomial-algorithm:bostan-mori",
+      "polynomial-algorithm:convolution",
+      "polynomial-algorithm:divide-and-conquer-ntt",
+      "polynomial-algorithm:fast-fourier-transform",
+      "polynomial-algorithm:formal-power-series",
+      "polynomial-algorithm:lagrange-interpolation",
+      "polynomial-algorithm:min-plus-convolution",
+      "polynomial-algorithm:multipoint-evaluation",
+      "polynomial-algorithm:number-theoretic-transform"
+    ],
+    "parent-tag": null
+  },
+  "polynomial-algorithm:berlekamp-massey": {
+    "name-en": "BerlekampMassey",
+    "name-ja": "Berlekamp-Massey法",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/algebra/polynomial.html"
+    ],
+    "description": "数列の初項列から、それを生成する最短の線形漸化式を求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:bostan-mori": {
+    "name-en": "BostanMori",
+    "name-ja": "Bostan-Mori法",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/polynomial.html"
+    ],
+    "description": "有理関数 P(x)/Q(x)（母関数）の第 N 項目（線形漸化式の第 N 項）を多項式乗算で高速に求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:convolution": {
+    "name-en": "Convolution",
+    "name-ja": "畳み込み",
+    "rank-color": "yellow",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/convolution.html",
+      "https://cp-algorithms.com/algebra/fft.html"
+    ],
+    "description": "二つの数列・多項式の積（畳み込み）を O(N log N) で高速に計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:divide-and-conquer-ntt": {
+    "name-en": "DivideAndConquerNtt",
+    "name-ja": "分割統治FFT/NTT",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/fft.html"
+    ],
+    "description": "多数の多項式の積や緩和付き畳み込みを分割統治（二分木マージ）で O(N log^2 N) に高速化します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:fast-fourier-transform": {
+    "name-en": "FastFourierTransform",
+    "name-ja": "高速フーリエ変換（FFT）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/fft.html"
+    ],
+    "description": "複素数上の離散フーリエ変換を用いて多項式乗算や畳み込みを高速に計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:formal-power-series": {
+    "name-en": "FormalPowerSeries",
+    "name-ja": "形式的冪級数（FPS）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/polynomial.html"
+    ],
+    "description": "母関数を形式的冪級数として扱い、逆元・log・exp・累乗などの演算で数え上げを行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:lagrange-interpolation": {
+    "name-en": "LagrangeInterpolation",
+    "name-ja": "ラグランジュ補間",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/algebra/polynomial.html"
+    ],
+    "description": "与えられた d+1 個の点の値から d 次以下の多項式の任意点での値を復元します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:min-plus-convolution": {
+    "name-en": "MinPlusConvolution",
+    "name-ja": "min-plus畳み込み",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "通常の畳み込みの和を min、積を和に置き換えた c[k] = min(a[i] + b[k-i]) を凸性（SMAWK等）を利用して高速計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:multipoint-evaluation": {
+    "name-en": "MultipointEvaluation",
+    "name-ja": "多点評価",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/algebra/polynomial.html"
+    ],
+    "description": "次数 N の多項式の M 個の点における値を部分積木と多項式剰余により O((N+M) log^2 N) で一括計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "polynomial-algorithm:number-theoretic-transform": {
+    "name-en": "NumberTheoreticTransform",
+    "name-ja": "数論変換（NTT）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/convolution.html",
+      "https://cp-algorithms.com/algebra/fft.html"
+    ],
+    "description": "998244353 などの適切な素数法の下で、誤差なく多項式乗算（畳み込み）を高速に行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "polynomial-algorithm"
+  },
+  "prefix-sum": {
+    "name-en": "PrefixSum",
+    "name-ja": "累積和",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "先頭からの累積値を前計算しておき、2点の差分で静的区間の和や個数を O(1) で求めます。",
+    "type": "solution",
+    "subtags": [
+      "prefix-sum:two-dimensional"
+    ],
+    "parent-tag": null
+  },
+  "prefix-sum:two-dimensional": {
+    "name-en": "TwoDimensionalPrefixSum",
+    "name-ja": "2次元累積和",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "二次元配列の矩形領域の総和を包除の形で O(1) で計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "prefix-sum"
+  },
+  "randomized-algorithm": {
+    "name-en": "RandomizedAlgorithm",
+    "name-ja": "乱択アルゴリズム",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "乱数（Zobrist Hash やランダム化探索など）を利用して期待計算量や衝突確率を制御します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "recursion": {
+    "name-en": "Recursion",
+    "name-ja": "再帰",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "自分自身を呼び出す再帰構造によって、フラクタル構造や探索・列挙を記述します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "reverse-thinking": {
+    "name-en": "ReverseThinking",
+    "name-ja": "逆順処理・後ろから考える",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "操作列や削除クエリを時間軸の逆順（後ろから）に辿ることで、辺の追加や単純な遷移へ帰着します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "run-length-encoding": {
+    "name-en": "RunLengthEncoding",
+    "name-ja": "ランレングス圧縮",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "同じ値が連続する区間を（値, 個数）の組に圧縮し、列の構造を簡潔に扱います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "set-cover": {
+    "name-en": "SetCover",
+    "name-ja": "集合被覆",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "全体集合を複数の部分集合で覆う最小個数や最小コストをbitDP等で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "sliding-window": {
+    "name-en": "SlidingWindow",
+    "name-ja": "スライディングウィンドウ",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/stack_queue_modification.html"
+    ],
+    "description": "固定長などの窓を1要素ずつずらしながら、窓内の集計値や状態を差分更新します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "small-to-large": {
+    "name-en": "SmallToLarge",
+    "name-ja": "マージテク（Small to Large）",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "二つの集合・データ構造を併合する際、小さい方を大きい方へ移すことで総移動回数を O(N log N) に抑えます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "sorting": {
+    "name-en": "Sorting",
+    "name-ja": "ソート",
+    "rank-color": "gray",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/algorithm/sort"
+    ],
+    "description": "要素を昇順・降順や独自の比較関数で整列し、探索や貪欲法・隣接比較を可能にします。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "sqrt-decomposition": {
+    "name-en": "SqrtDecomposition",
+    "name-ja": "平方分割",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/sqrt_decomposition.html"
+    ],
+    "description": "列やクエリ、あるいは次数・値の大小を √N 程度で分割し、両側を異なる手法で高速に処理します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "string-algorithm": {
+    "name-en": "StringAlgorithm",
+    "name-ja": "文字列アルゴリズム",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/string/string-hashing.html"
+    ],
+    "description": "文字列検索・照合・接頭辞/接尾辞構造・回文・周期性などを効率よく扱うアルゴリズムです。",
+    "type": "solution",
+    "subtags": [
+      "string-algorithm:aho-corasick",
+      "string-algorithm:finite-automaton",
+      "string-algorithm:kmp",
+      "string-algorithm:lyndon-factorization",
+      "string-algorithm:manacher",
+      "string-algorithm:pattern-matching",
+      "string-algorithm:rolling-hash",
+      "string-algorithm:z-algorithm"
+    ],
+    "parent-tag": null
+  },
+  "string-algorithm:aho-corasick": {
+    "name-en": "AhoCorasick",
+    "name-ja": "Aho-Corasick法",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/string/aho_corasick.html"
+    ],
+    "description": "Trie木に失敗遷移辺を張ったオートマトンを構築し、複数パターンの出現を一括検索・DP化します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "string-algorithm"
+  },
+  "string-algorithm:finite-automaton": {
+    "name-en": "FiniteAutomaton",
+    "name-ja": "有限オートマトン",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/string/prefix-function.html"
+    ],
+    "description": "文字列の受理条件や部分列・禁止語を状態遷移機械（DFA）として表現しDP等と組み合わせます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "string-algorithm"
+  },
+  "string-algorithm:kmp": {
+    "name-en": "Kmp",
+    "name-ja": "KMP法（接頭辞関数）",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/string/prefix-function.html"
+    ],
+    "description": "接頭辞関数（Morris-Pratt / KMP配列）を用いてパターン検索や最小周期を線形時間で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "string-algorithm"
+  },
+  "string-algorithm:lyndon-factorization": {
+    "name-en": "LyndonFactorization",
+    "name-ja": "Lyndon分解",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/string/lyndon_factorization.html"
+    ],
+    "description": "文字列を Lyndon 語（全ての真の接尾辞より辞書順で小さい語）の広義単調減少列へ Duval のアルゴリズム等で分解します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "string-algorithm"
+  },
+  "string-algorithm:manacher": {
+    "name-en": "Manacher",
+    "name-ja": "Manacher法",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/string/manacher.html"
+    ],
+    "description": "各文字を中心とする最長回文の半径を線形時間で一括計算します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "string-algorithm"
+  },
+  "string-algorithm:pattern-matching": {
+    "name-en": "PatternMatching",
+    "name-ja": "パターンマッチング",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/string/prefix-function.html"
+    ],
+    "description": "テキスト中から指定パターンに一致する位置や出現回数を効率よく探索します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "string-algorithm"
+  },
+  "string-algorithm:rolling-hash": {
+    "name-en": "RollingHash",
+    "name-ja": "ローリングハッシュ",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/string/string-hashing.html",
+      "https://cp-algorithms.com/string/rabin-karp.html"
+    ],
+    "description": "部分文字列を多項式ハッシュで表し、任意の部分文字列同士の一致比較やLCPを高速化します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "string-algorithm"
+  },
+  "string-algorithm:z-algorithm": {
+    "name-en": "ZAlgorithm",
+    "name-ja": "Zアルゴリズム",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/string.html",
+      "https://cp-algorithms.com/string/z-function.html"
+    ],
+    "description": "各開始位置 i について S[0..] と S[i..] の最長共通接頭辞（LCP）の長さを線形時間で求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": "string-algorithm"
+  },
+  "ternary-search": {
+    "name-en": "TernarySearch",
+    "name-ja": "三分探索",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/num_methods/ternary_search.html"
+    ],
+    "description": "単峰性（凸性・凹性）を持つ関数の極値を、探索区間を3分割して縮小しながら求めます。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "two-pointers": {
+    "name-en": "TwoPointers",
+    "name-ja": "尺取り法（二ポインタ法）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "連続区間の左右端や二つの配列の添字を単調に進め、条件を満たす可変長区間を線形時間で探索します。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "zobrist-hash": {
+    "name-en": "ZobristHash",
+    "name-ja": "Zobrist Hash",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "各要素にランダムなハッシュ値を割り当ててXORや和を取ることで、集合や多重集合の一致判定を O(1) で行います。",
+    "type": "solution",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "adjacency-list": {
+    "name-en": "AdjacencyList",
+    "name-ja": "隣接リスト",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "description": "各頂点から伸びる辺のリストを配列で保持する基本的な疎グラフ表現です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "adjacency-matrix": {
+    "name-en": "AdjacencyMatrix",
+    "name-ja": "隣接行列",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    ],
+    "description": "頂点対 (u, v) の辺の有無や重みを V×V の二次元配列で表す密グラフ表現です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "binary-search-tree": {
+    "name-en": "BinarySearchTree",
+    "name-ja": "平衡二分探索木",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/treap.html"
+    ],
+    "description": "順序を保った二分木で要素の挿入・削除・検索や分割・併合を対数時間で行います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "bitset": {
+    "name-en": "Bitset",
+    "name-ja": "ビット集合（Bitset）",
+    "rank-color": "green",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/utility/bitset"
+    ],
+    "description": "固定長の真偽値配列をワード単位のビット並列演算で高速・省メモリに処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "cartesian-tree": {
+    "name-en": "CartesianTree",
+    "name-ja": "Cartesian Tree（デカルト木）",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/rmq_linear.html"
+    ],
+    "description": "配列の最小値・最大値を根に再帰的に分割した二分木で、区間最小値やヒストグラム問題に用います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "deque": {
+    "name-en": "Deque",
+    "name-ja": "両端キュー（Deque）",
+    "rank-color": "gray",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/deque"
+    ],
+    "description": "先頭・末尾の両端から O(1) で要素を追加・削除できる線形データ構造です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "disjoint-sparse-table": {
+    "name-en": "DisjointSparseTable",
+    "name-ja": "Disjoint Sparse Table",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/sparse-table.html"
+    ],
+    "description": "結合律を満たす半群（冪等性不要）に対する静的配列の区間積クエリを O(1) で処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "euler-tour-tree": {
+    "name-en": "EulerTourTree",
+    "name-ja": "Euler Tour Tree",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/treap.html"
+    ],
+    "description": "森のオイラーツアーを平衡二分探索木で管理し、動的森の連結性や部分木集計を処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "fenwick-tree": {
+    "name-en": "FenwickTree",
+    "name-ja": "Fenwick木（BIT）",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/fenwicktree.html",
+      "https://cp-algorithms.com/data_structures/fenwick.html"
+    ],
+    "description": "一点加算と先頭からの累積和（prefix sum）を省メモリかつ低定数倍の対数時間で処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "hash-table": {
+    "name-en": "HashTable",
+    "name-ja": "ハッシュテーブル",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/unordered_map"
+    ],
+    "description": "ハッシュ関数により平均 O(1) でキーの検索・挿入・削除を行います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "heap": {
+    "name-en": "Heap",
+    "name-ja": "ヒープ",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/priority_queue"
+    ],
+    "description": "最大値または最小値の要素を効率よく取り出せる木ベースのデータ構造です。",
+    "type": "data-structure",
+    "subtags": [
+      "heap:meldable-heap",
+      "heap:priority-queue"
+    ],
+    "parent-tag": null
+  },
+  "heap:meldable-heap": {
+    "name-en": "MeldableHeap",
+    "name-ja": "マージ可能ヒープ",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/randomized_heap.html"
+    ],
+    "description": "二つのヒープの併合（meld）を対数時間で行えるヒープ（左偏木・ペアリングヒープ・Skew Heap等）です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "heap"
+  },
+  "heap:priority-queue": {
+    "name-en": "PriorityQueue",
+    "name-ja": "優先度付きキュー",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/priority_queue"
+    ],
+    "description": "最大値または最小値の要素を O(log N) で挿入・取り出しできる標準的な二分ヒープです。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "heap"
+  },
+  "kd-tree": {
+    "name-en": "KdTree",
+    "name-ja": "k-d木",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "多次元空間の点を各軸で交互に分割して管理し、矩形領域検索や最近傍探索を行います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "lcp-array": {
+    "name-en": "LcpArray",
+    "name-ja": "LCP配列（高さ配列）",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/string.html",
+      "https://cp-algorithms.com/string/suffix-array.html"
+    ],
+    "description": "接尾辞配列上で隣接する接尾辞同士の最長共通接頭辞の長さを保持する配列です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "li-chao-tree": {
+    "name-en": "LiChaoTree",
+    "name-ja": "Li Chao Tree",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/geometry/convex_hull_trick.html"
+    ],
+    "description": "セグメント木上で直線・線分の最小値/最大値クエリを傾きの順序制約なしで処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "link-cut-tree": {
+    "name-en": "LinkCutTree",
+    "name-ja": "Link-Cut Tree",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "Splay木による動的HL分解で、森の辺の追加（link）・削除（cut）とパスクエリを動的に処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "linked-list": {
+    "name-en": "LinkedList",
+    "name-ja": "連結リスト",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/list"
+    ],
+    "description": "前後の要素への参照を持ち、既知の位置への挿入・削除を O(1) で行う線形構造です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "map": {
+    "name-en": "Map",
+    "name-ja": "連想配列（Map）",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/map"
+    ],
+    "description": "キーと値の対応を順序付きまたはハッシュで管理し、動的な検索・集計を行います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "matrix": {
+    "name-en": "Matrix",
+    "name-ja": "行列",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/linear_algebra/linear-system-gauss.html"
+    ],
+    "description": "数値を二次元格子状に並べた構造で、行列積・行列累乗・線形変換の表現に用います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "monotonic-queue": {
+    "name-en": "MonotonicQueue",
+    "name-ja": "単調キュー（スライド最小値）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/stack_queue_modification.html"
+    ],
+    "description": "両端キュー内の要素を単調に保ち、スライドする区間の最小値・最大値を償却 O(1) で取得します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "monotonic-stack": {
+    "name-en": "MonotonicStack",
+    "name-ja": "単調スタック",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/stack_queue_modification.html"
+    ],
+    "description": "スタック内の要素を単調に保ち、左右で最初に小さい/大きい要素や最大長方形を線形時間で求めます。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "multiset": {
+    "name-en": "Multiset",
+    "name-ja": "多重集合（Multiset）",
+    "rank-color": "green",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/multiset"
+    ],
+    "description": "重複を許して要素を順序付きに管理し、最小値・最大値・二分探索・削除を対数時間で行います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "odt": {
+    "name-en": "Odt",
+    "name-ja": "ODT（Chtholly Tree）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/map"
+    ],
+    "description": "同じ値を持つ連続区間を順序付き集合でまとめて管理し、区間代入クエリなどを償却高速に処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "order-statistics-tree": {
+    "name-en": "OrderStatisticsTree",
+    "name-ja": "順序統計木",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/treap.html"
+    ],
+    "description": "要素の挿入・削除に加え、k番目の要素の取得や順位（x未満の個数）を対数時間で処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "palindromic-tree": {
+    "name-en": "PalindromicTree",
+    "name-ja": "回文木（Eertree）",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/string/manacher.html"
+    ],
+    "description": "文字列中のすべての異なる回文部分文字列を頂点として表現するオートマトン型データ構造です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "persistent-data-structure": {
+    "name-en": "PersistentDataStructure",
+    "name-ja": "永続データ構造",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "description": "更新後も過去の全バージョンを保持し、過去時点への参照や分岐更新を可能にする構造です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "queue": {
+    "name-en": "Queue",
+    "name-ja": "キュー",
+    "rank-color": "gray",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/queue"
+    ],
+    "description": "先入れ先出し（FIFO）で要素を管理する基本的なデータ構造です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "range-tree": {
+    "name-en": "RangeTree",
+    "name-ja": "領域木（Range Tree）",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "description": "各ノードに次の次元のデータ構造を入れ子にして、多次元矩形領域内の点集計を処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "segment-tree": {
+    "name-en": "SegmentTree",
+    "name-ja": "セグメント木",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/segtree.html",
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "description": "モノイドの区間積クエリと一点更新（および木上二分探索）を対数時間で処理します。",
+    "type": "data-structure",
+    "subtags": [
+      "segment-tree:beats",
+      "segment-tree:dual",
+      "segment-tree:dynamic",
+      "segment-tree:lazy",
+      "segment-tree:persistent"
+    ],
+    "parent-tag": null
+  },
+  "segment-tree:beats": {
+    "name-en": "SegmentTreeBeats",
+    "name-ja": "Segment Tree Beats",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "description": "区間 chmin/chmax などの非線形な区間更新を、最大値・2番目最大値等の管理で償却高速に処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "segment-tree"
+  },
+  "segment-tree:dual": {
+    "name-en": "DualSegmentTree",
+    "name-ja": "双対セグメント木",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "description": "区間への作用（更新）と一点の取得のみに特化し、遅延セグメント木より軽量に動作するセグメント木です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "segment-tree"
+  },
+  "segment-tree:dynamic": {
+    "name-en": "DynamicSegmentTree",
+    "name-ja": "動的セグメント木",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "description": "必要なノードのみを動的に生成し、巨大な座標範囲に対する区間クエリを省メモリで処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "segment-tree"
+  },
+  "segment-tree:lazy": {
+    "name-en": "LazySegmentTree",
+    "name-ja": "遅延セグメント木",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/lazysegtree.html",
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "description": "区間更新の作用を遅延評価することで、区間更新と区間取得の両方を対数時間で処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "segment-tree"
+  },
+  "segment-tree:persistent": {
+    "name-en": "PersistentSegmentTree",
+    "name-ja": "永続セグメント木",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "description": "更新経路の O(log N) 個のノードのみを複製し、過去の版の区間クエリも同時に処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "segment-tree"
+  },
+  "set": {
+    "name-en": "Set",
+    "name-ja": "集合（Set）",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/set"
+    ],
+    "description": "重複のない要素を順序付きで管理し、挿入・削除・存在判定・隣接要素の二分探索を行います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "sparse-table": {
+    "name-en": "SparseTable",
+    "name-ja": "Sparse Table",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/sparse-table.html"
+    ],
+    "description": "静的配列に対する冪等な区間演算（min/max/gcd等）を前計算 O(N log N)、クエリ O(1) で処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "splay-tree": {
+    "name-en": "SplayTree",
+    "name-ja": "Splay木",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "アクセスした節点を回転で根へ移動させる自己調整型の平衡二分探索木です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "sqrt-tree": {
+    "name-en": "SqrtTree",
+    "name-ja": "Sqrt Tree",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/sqrt-tree.html"
+    ],
+    "description": "平方分割を階層的に適用し、結合律を満たす半群の静的区間クエリを O(1) で処理します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "stack": {
+    "name-en": "Stack",
+    "name-ja": "スタック",
+    "rank-color": "gray",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/container/stack"
+    ],
+    "description": "後入れ先出し（LIFO）で要素を管理し、括弧対応やDFS・構文解析に利用します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "suffix-array": {
+    "name-en": "SuffixArray",
+    "name-ja": "接尾辞配列（Suffix Array）",
+    "rank-color": "blue",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/string.html",
+      "https://cp-algorithms.com/string/suffix-array.html"
+    ],
+    "description": "文字列の全接尾辞を辞書順に並べたインデックス配列で、部分文字列検索や数え上げに利用します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "suffix-automaton": {
+    "name-en": "SuffixAutomaton",
+    "name-ja": "接尾辞オートマトン（SAM）",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/string/suffix-automaton.html"
+    ],
+    "description": "文字列の全部分文字列を受理する最小の決定性有限オートマトンを線形サイズで構築します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "suffix-tree": {
+    "name-en": "SuffixTree",
+    "name-ja": "接尾辞木（Suffix Tree）",
+    "rank-color": "orange",
+    "resources": [
+      "https://cp-algorithms.com/string/suffix-tree-ukkonen.html"
+    ],
+    "description": "文字列の全接尾辞を圧縮Trie木として表現したデータ構造です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "swag": {
+    "name-en": "Swag",
+    "name-ja": "SWAG（Sliding Window Aggregation）",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/stack_queue_modification.html"
+    ],
+    "description": "二つのスタックでキューを構成し、半群のスライド区間全体の積を償却 O(1) で計算します。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "top-tree": {
+    "name-en": "TopTree",
+    "name-ja": "Top Tree",
+    "rank-color": "red",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "動的な木のパス集約だけでなく部分木集約や木DPの動的更新も扱える高度な動的木です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "treap": {
+    "name-en": "Treap",
+    "name-ja": "Treap",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/treap.html"
+    ],
+    "description": "乱数優先度によるヒープ条件とキーの二分探索木条件を同時に満たす平衡二分探索木です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "trie": {
+    "name-en": "Trie",
+    "name-ja": "Trie木",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/string/aho_corasick.html"
+    ],
+    "description": "文字列集合を共通接頭辞を共有する木構造で管理し、接頭辞検索や辞書管理を行います。",
+    "type": "data-structure",
+    "subtags": [
+      "trie:binary"
+    ],
+    "parent-tag": null
+  },
+  "trie:binary": {
+    "name-en": "BinaryTrie",
+    "name-ja": "Binary Trie",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/algebra/bit-manipulation.html"
+    ],
+    "description": "非負整数を上位ビットから2分木（Trie）で管理し、XOR最大/最小化やk番目取得を高速に行います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "trie"
+  },
+  "union-find": {
+    "name-en": "UnionFind",
+    "name-ja": "Union-Find（DSU）",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/dsu.html",
+      "https://cp-algorithms.com/data_structures/disjoint_set_union.html"
+    ],
+    "description": "素集合の併合と同一集合判定・連結成分サイズ取得をほぼ O(1) で処理します。",
+    "type": "data-structure",
+    "subtags": [
+      "union-find:rollback",
+      "union-find:weighted"
+    ],
+    "parent-tag": null
+  },
+  "union-find:rollback": {
+    "name-en": "RollbackUnionFind",
+    "name-ja": "Rollback付きUnion-Find",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/deleting_in_log_n.html"
+    ],
+    "description": "経路圧縮を行わず変更履歴をスタックで保持することで、直前の併合操作を巻き戻せる Union-Find です。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "union-find"
+  },
+  "union-find:weighted": {
+    "name-en": "WeightedUnionFind",
+    "name-ja": "重み付きUnion-Find",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/disjoint_set_union.html"
+    ],
+    "description": "各要素にポテンシャル（差分制約）を持たせ、二要素間の差の整合性判定と差分取得を行います。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": "union-find"
+  },
+  "wavelet-matrix": {
+    "name-en": "WaveletMatrix",
+    "name-ja": "Wavelet Matrix",
+    "rank-color": "yellow",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "静的配列の区間内 k 番目・範囲内の値個数・度数などをビット列の rank/select で高速に求めます。",
+    "type": "data-structure",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "arbitrary-precision": {
+    "name-en": "ArbitraryPrecision",
+    "name-ja": "多倍長整数・任意精度",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/algebra/big-integer.html"
+    ],
+    "description": "64ビット整数型に収まらない巨大な数値を多倍長整数や __int128 等で扱う必要がある問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "bipartite-graph": {
+    "name-en": "BipartiteGraph",
+    "name-ja": "二部グラフ",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/bipartite-check.html"
+    ],
+    "description": "頂点集合を2色に塗り分けられ、同色間に辺がないグラフ構造を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "bracket-sequence": {
+    "name-en": "BracketSequence",
+    "name-ja": "括弧列",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/bracket_sequences.html"
+    ],
+    "description": "正しい括弧列の対応関係・深さの累積和（非負性と終端0）・構造木を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "complement-graph": {
+    "name-en": "ComplementGraph",
+    "name-ja": "補グラフ",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "辺の有無を反転させた補グラフ（与えられない辺からなるグラフ）の構造を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "complete-graph": {
+    "name-en": "CompleteGraph",
+    "name-ja": "完全グラフ",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "すべての頂点対の間に辺が存在する完全グラフ（またはその部分構造）を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "connected-components": {
+    "name-en": "ConnectedComponents",
+    "name-ja": "連結成分",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/search-for-connected-components.html"
+    ],
+    "description": "グラフの連結性や互いに到達可能な極大頂点集合（連結成分）に着目する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "construction": {
+    "name-en": "Construction",
+    "name-ja": "構成問題",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "条件を満たす数列・文字列・グラフ・配置などの具体例を一つ構成して出力する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "counting": {
+    "name-en": "Counting",
+    "name-ja": "数え上げ",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    ],
+    "description": "条件を満たす組合せ・配置・手順の総数（しばしば mod 付き）を求める問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "cycle": {
+    "name-en": "Cycle",
+    "name-ja": "閉路",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/finding-cycle.html"
+    ],
+    "description": "グラフ上の閉路の検出・数え上げ、または操作の周期的な循環構造が現れる問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "dag": {
+    "name-en": "Dag",
+    "name-ja": "DAG（有向非巡回グラフ）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/topological-sort.html"
+    ],
+    "description": "有向閉路を持たないグラフ構造（依存関係や順序関係）を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "dense-graph": {
+    "name-en": "DenseGraph",
+    "name-ja": "密グラフ",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    ],
+    "description": "辺数が頂点数の二乗に近い密なグラフ（あるいは補グラフ）の性質を利用する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "directed-graph": {
+    "name-en": "DirectedGraph",
+    "name-ja": "有向グラフ",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/topological-sort.html"
+    ],
+    "description": "辺に向きがあるグラフを入力または状態遷移モデルとして扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "expected-value": {
+    "name-en": "ExpectedValue",
+    "name-ja": "期待値",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "確率変数の期待値や期待値の線形性を利用して計算する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "floating-point": {
+    "name-en": "FloatingPoint",
+    "name-ja": "浮動小数点・誤差注意",
+    "rank-color": "green",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/language/types"
+    ],
+    "description": "実数計算における丸め誤差・精度落ち・EPS設定や整数化による回避に注意が必要な問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "functional-graph": {
+    "name-en": "FunctionalGraph",
+    "name-ja": "Functional Graph",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/others/tortoise_and_hare.html"
+    ],
+    "description": "各頂点の出次数がちょうど1である有向グラフ（なもりグラフの集合）を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "game": {
+    "name-en": "Game",
+    "name-ja": "ゲーム",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/game_theory/games_on_graphs.html"
+    ],
+    "description": "複数のプレイヤーが交互に最適行動をとるゲームの勝敗や最終スコアを問う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "graph": {
+    "name-en": "Graph",
+    "name-ja": "グラフ",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "description": "頂点と辺の関係（またはグラフへの言い換え・モデリング）を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "grid": {
+    "name-en": "Grid",
+    "name-ja": "グリッド",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "description": "二次元格子盤面上の移動・塗り分け・配置・連結領域などを扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "implementation-heavy": {
+    "name-en": "ImplementationHeavy",
+    "name-ja": "重実装",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "考察よりも複雑な状態管理や細かい条件分岐の正確な実装が主な難所となる問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "interactive": {
+    "name-en": "Interactive",
+    "name-ja": "インタラクティブ",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "プログラムの出力に応じてジャッジから動的に応答を受け取りながら解く対話形式の問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "interval": {
+    "name-en": "Interval",
+    "name-ja": "区間",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/geometry/length-of-segments-union.html"
+    ],
+    "description": "数直線や配列上の連続区間、区間の重なり・包含・スケジューリングを扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "kth-element": {
+    "name-en": "KthElement",
+    "name-ja": "K番目の要素",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/sequences/k-th.html"
+    ],
+    "description": "条件を満たす集合や辞書順・値の順序において K 番目の要素を求める問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "lexicographical-order": {
+    "name-en": "LexicographicalOrder",
+    "name-ja": "辞書順",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/algorithm/lexicographical_compare"
+    ],
+    "description": "文字列や数列の辞書順最小・最大、または辞書順での順位を問う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "maximization": {
+    "name-en": "Maximization",
+    "name-ja": "最大化",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "制約条件の下でスコアや個数などの目的値を最大化する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "median": {
+    "name-en": "Median",
+    "name-ja": "中央値",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "集合や区間の中央値の最大化・最小化、あるいは中央値による距離和最小化を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "mex": {
+    "name-en": "Mex",
+    "name-ja": "MEX（最小非負除外整数）",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/sequences/mex.html"
+    ],
+    "description": "集合に含まれない最小の非負整数（MEX）の性質やクエリを扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "minimization": {
+    "name-en": "Minimization",
+    "name-ja": "最小化",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "制約条件の下でコストや操作回数などの目的値を最小化する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "multiple-test-cases": {
+    "name-en": "MultipleTestCases",
+    "name-ja": "マルチテストケース",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "1回の実行で複数の独立したテストケースをまとめて処理する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "offline-processing": {
+    "name-en": "OfflineProcessing",
+    "name-ja": "オフライン処理",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/sqrt_decomposition.html"
+    ],
+    "description": "全クエリを先読みして並べ替えたり逆順に処理したりすることで高速化できる問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "online-processing": {
+    "name-en": "OnlineProcessing",
+    "name-ja": "オンライン処理",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "前のクエリの答えに依存する暗号化などにより、クエリを先読みせず逐次応答する必要がある問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "overflow": {
+    "name-en": "Overflow",
+    "name-ja": "オーバーフロー注意",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/language/types"
+    ],
+    "description": "計算途中の値が32ビット・64ビット整数型の範囲を超えないよう型選択や順序に注意が必要な問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "palindrome": {
+    "name-en": "Palindrome",
+    "name-ja": "回文",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/string/manacher.html"
+    ],
+    "description": "前から読んでも後ろから読んでも同じになる文字列・数列の性質を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "path-counting": {
+    "name-en": "PathCounting",
+    "name-ja": "経路数え上げ",
+    "rank-color": "green",
+    "resources": [
+      "https://atcoder.jp/contests/dp/tasks/dp_h"
+    ],
+    "description": "グリッドやグラフ上で条件を満たす経路の本数を数え上げる問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "periodicity": {
+    "name-en": "Periodicity",
+    "name-ja": "周期性",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/others/tortoise_and_hare.html"
+    ],
+    "description": "操作や数列・状態遷移が一定ステップ後に循環する周期性を利用して高速化する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "permutation": {
+    "name-en": "Permutation",
+    "name-ja": "順列・置換",
+    "rank-color": "brown",
+    "resources": [
+      "https://en.cppreference.com/w/cpp/algorithm/next_permutation"
+    ],
+    "description": "1 から N までの順列や置換のサイクル分解・転倒などの構造を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "polynomial": {
+    "name-en": "Polynomial",
+    "name-ja": "多項式",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/algebra/polynomial.html"
+    ],
+    "description": "多項式の係数・根・母関数表現が問題の構造として現れる問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "probability": {
+    "name-en": "Probability",
+    "name-ja": "確率",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "ランダムな試行の結果が条件を満たす確率を計算する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "query": {
+    "name-en": "Query",
+    "name-ja": "クエリ処理",
+    "rank-color": "brown",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/segtree.html"
+    ],
+    "description": "入力として与えられる多数の質問や更新命令へ高速に応答する問題です。",
+    "type": "feature",
+    "subtags": [
+      "query:dynamic",
+      "query:path",
+      "query:range",
+      "query:range-minimum",
+      "query:static",
+      "query:subtree"
+    ],
+    "parent-tag": null
+  },
+  "query:dynamic": {
+    "name-en": "DynamicQuery",
+    "name-ja": "動的クエリ",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/segtree.html"
+    ],
+    "description": "データへの更新操作と取得クエリが混在して与えられる問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": "query"
+  },
+  "query:path": {
+    "name-en": "PathQuery",
+    "name-ja": "パスクエリ",
+    "rank-color": "blue",
+    "resources": [
+      "https://cp-algorithms.com/graph/hld.html"
+    ],
+    "description": "木上の二頂点を結ぶ単純パス上の辺・頂点に対する集計や更新を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": "query"
+  },
+  "query:range": {
+    "name-en": "RangeQuery",
+    "name-ja": "区間クエリ",
+    "rank-color": "cyan",
+    "resources": [
+      "https://atcoder.github.io/ac-library/production/document_en/segtree.html"
+    ],
+    "description": "配列の連続部分区間 [L, R) に対する集計や更新を繰り返し処理する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": "query"
+  },
+  "query:range-minimum": {
+    "name-en": "RangeMinimumQuery",
+    "name-ja": "区間最小値クエリ（RMQ）",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/sequences/rmq.html",
+      "https://cp-algorithms.com/data_structures/sparse-table.html"
+    ],
+    "description": "配列の指定区間内の最小値（または最大値）を繰り返し求めるクエリ問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": "query"
+  },
+  "query:static": {
+    "name-en": "StaticQuery",
+    "name-ja": "静的クエリ",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/data_structures/sparse-table.html"
+    ],
+    "description": "データ本体への更新がなく、前計算と取得クエリのみで処理できる問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": "query"
+  },
+  "query:subtree": {
+    "name-en": "SubtreeQuery",
+    "name-ja": "部分木クエリ",
+    "rank-color": "cyan",
+    "resources": [
+      "https://cp-algorithms.com/graph/lca.html"
+    ],
+    "description": "根付き木の指定頂点を根とする部分木全体に対する集計や更新を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": "query"
+  },
+  "sequence": {
+    "name-en": "Sequence",
+    "name-ja": "数列",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "順序を持つ要素列の操作・性質・変換を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "simulation": {
+    "name-en": "Simulation",
+    "name-ja": "シミュレーション",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "問題文で定義された操作や時間経過を手順どおりに再現する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "sparse-graph": {
+    "name-en": "SparseGraph",
+    "name-ja": "疎グラフ",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/graph/dijkstra_sparse.html"
+    ],
+    "description": "頂点数に比べて辺数が少ない疎グラフの性質を利用する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "string": {
+    "name-en": "String",
+    "name-ja": "文字列",
+    "rank-color": "gray",
+    "resources": [
+      "https://cp-algorithms.com/string/string-hashing.html"
+    ],
+    "description": "文字の並びを入力や操作対象として扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "subarray": {
+    "name-en": "Subarray",
+    "name-ja": "連続部分列・部分文字列",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "配列の連続部分列や文字列の連続部分文字列（substring）を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "subsequence": {
+    "name-en": "Subsequence",
+    "name-ja": "部分列",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html"
+    ],
+    "description": "元の順序を保ちつつ非連続に要素を取り出した部分列を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "symmetry": {
+    "name-en": "Symmetry",
+    "name-ja": "対称性",
+    "rank-color": "green",
+    "resources": [
+      "https://cp-algorithms.com/navigation.html"
+    ],
+    "description": "盤面・操作・変数・幾何図形の対称性に着目して探索や場合分けを簡略化する問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "tree": {
+    "name-en": "Tree",
+    "name-ja": "木",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/depth-first-search.html"
+    ],
+    "description": "連結で閉路を持たないグラフ（木・森）の構造を扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "undirected-graph": {
+    "name-en": "UndirectedGraph",
+    "name-ja": "無向グラフ",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "description": "辺に向きがない無向グラフを入力またはモデルとして扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  },
+  "weighted-graph": {
+    "name-en": "WeightedGraph",
+    "name-ja": "重み付きグラフ",
+    "rank-color": "brown",
+    "resources": [
+      "https://cp-algorithms.com/graph/dijkstra.html"
+    ],
+    "description": "辺や頂点にコスト・距離・容量などの重みが付いたグラフを扱う問題です。",
+    "type": "feature",
+    "subtags": [],
+    "parent-tag": null
+  }
+}
