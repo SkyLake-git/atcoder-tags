@@ -22606,13 +22606,15 @@
   "abc487_a": {
     "problem-name": "A - Inch",
     "tags": [
-      "math"
+      "math",
+      "floating-point"
     ]
   },
   "abc487_b": {
     "problem-name": "B - D/vided by 2",
     "tags": [
       "math",
+      "floating-point",
       "minimization"
     ]
   },
