@@ -22602,5 +22602,87 @@
       "minimization",
       "multiple-test-cases"
     ]
+  },
+  "abc487_a": {
+    "problem-name": "A - Inch",
+    "tags": [
+      "math"
+    ]
+  },
+  "abc487_b": {
+    "problem-name": "B - D/vided by 2",
+    "tags": [
+      "math",
+      "minimization"
+    ]
+  },
+  "abc487_c": {
+    "problem-name": "C - Melonpan",
+    "tags": [
+      "breadth-first-search",
+      "graph-algorithm",
+      "graph-algorithm:shortest-path",
+      "parity",
+      "adjacency-list",
+      "queue",
+      "directed-graph",
+      "graph",
+      "grid",
+      "minimization"
+    ]
+  },
+  "abc487_d": {
+    "problem-name": "D - Two stamps",
+    "tags": [
+      "sorting",
+      "set",
+      "construction",
+      "grid"
+    ]
+  },
+  "abc487_e": {
+    "problem-name": "E - D//v//sible",
+    "tags": [
+      "fast-exponentiation",
+      "math",
+      "modular-arithmetic",
+      "number-theory",
+      "number-theory:gcd",
+      "pigeonhole-principle",
+      "kth-element",
+      "periodicity"
+    ]
+  },
+  "abc487_f": {
+    "problem-name": "F - Uninchet",
+    "tags": [
+      "dynamic-programming",
+      "dynamic-programming:tree-dp",
+      "greedy",
+      "sorting",
+      "adjacency-list",
+      "minimization",
+      "tree"
+    ]
+  },
+  "abc487_g": {
+    "problem-name": "G - D///v///s///ble",
+    "tags": [
+      "binary-search",
+      "bitwise",
+      "bitwise:fast-mobius-transform",
+      "bitwise:fast-zeta-transform",
+      "graph-algorithm",
+      "graph-algorithm:matching",
+      "number-theory",
+      "number-theory:gcd",
+      "number-theory:lcm",
+      "parametric-search",
+      "bipartite-graph",
+      "graph",
+      "minimization",
+      "overflow",
+      "sequence"
+    ]
   }
 }
